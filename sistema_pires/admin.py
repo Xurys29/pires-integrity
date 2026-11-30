@@ -15,7 +15,9 @@ from django.core.exceptions import NON_FIELD_ERRORS, ValidationError
 from django.db import models as db_models
 from django.utils import timezone
 from django.utils.html import format_html
-from django.urls import reverse
+from django.urls import reverse, path
+from django.http import JsonResponse
+from uuid import UUID
 
 from . import models as m
 
@@ -135,6 +137,22 @@ class DomainModelForm(forms.ModelForm):
             if self.instance.company_id:
                 self.fields["procedure"].queryset = self.fields["procedure"].queryset.filter(company_id=self.instance.company_id)
 
+        if isinstance(self.instance, m.ThicknessReading) and "series" in self.fields:
+            # POST é o contexto do formulário vinculado; opções do cliente não são confiáveis.
+            position = self.data.get(self.add_prefix("position")) if self.is_bound else self.instance.position_id
+            company = self.data.get(self.add_prefix("company")) if self.is_bound else self.instance.company_id
+            queryset = self.fields["series"].queryset
+            try:
+                position, company = UUID(str(position)), UUID(str(company))
+            except (ValueError, TypeError, AttributeError):
+                queryset = queryset.none()
+            else:
+                queryset = queryset.filter(position_id=position, company_id=company,
+                                            position__company_id=company)
+            self.fields["series"].queryset = queryset
+            self.fields["series"].widget.attrs["data-series-url"] = reverse(
+                "admin:sistema_pires_thicknessreading_series_options")
+
     def _update_errors(self, errors):
         if hasattr(errors, "error_dict"):
             mapped = {}
@@ -153,6 +171,36 @@ class PiresAdmin(admin.ModelAdmin):
     save_on_top = True
     show_full_result_count = False
     actions = None
+
+    @property
+    def media(self):
+        media = super().media
+        if self.model is m.ThicknessReading:
+            media += forms.Media(js=["sistema_pires/admin/thickness_series.js"])
+        return media
+
+    def get_urls(self):
+        urls = super().get_urls()
+        if self.model is m.ThicknessReading:
+            urls = [path("series-options/", self.admin_site.admin_view(self.series_options),
+                         name="sistema_pires_thicknessreading_series_options")] + urls
+        return urls
+
+    def series_options(self, request):
+        """Opções restritas por permissão, empresa e posição; sem acesso público."""
+        if not self.has_add_permission(request):
+            return JsonResponse({"results": []}, status=403)
+        if request.method != "GET":
+            return JsonResponse({"results": []}, status=405)
+        try:
+            position = UUID(request.GET.get("position", ""))
+            company = UUID(request.GET.get("company", ""))
+        except (ValueError, TypeError, AttributeError):
+            return JsonResponse({"results": []}, status=400)
+        rows = scoped_queryset(m.MeasurementSeries.objects.all(), request).filter(
+            company_id=company, position_id=position, position__company_id=company
+        ).select_related("position").order_by("code", "pk")
+        return JsonResponse({"results": [{"id": str(row.pk), "text": str(row)} for row in rows]})
 
     def get_queryset(self, request):
         return scoped_queryset(super().get_queryset(request), request)
@@ -512,7 +560,8 @@ def register_models():
             autocomplete_fields=tuple(field.name for field in model._meta.fields
                                       if isinstance(field, db_models.ForeignKey)
                                       and field.name not in {"created_by", "updated_by"}
-                                      and not (model is m.MeasurementSeries and field.name == "procedure")),
+                                      and not (model is m.MeasurementSeries and field.name == "procedure")
+                                      and not (model is m.ThicknessReading and field.name == "series")),
             ordering=("-created_at",),
         )
         admin.site.register(model, type(f"{model.__name__}Admin", (base,), attrs))

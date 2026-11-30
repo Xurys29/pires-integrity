@@ -7,6 +7,7 @@ from django.utils import timezone
 from sistema_pires import models as m
 from sistema_pires.services.calcs.registro_medicoes import calculate_series, register_reading, register_reading_review
 from . import test_thickness_models as fixtures
+from .me_evidence_fixtures import attach_required_photos
 
 
 class ThicknessServiceTests(TestCase):
@@ -27,6 +28,7 @@ class ThicknessServiceTests(TestCase):
             point_revision=self.point_revision,series=self.series,value=Decimal(value),unit=unit,
             measured_at=self.now-timedelta(days=days),measured_by=self.prof,sequence=last.sequence+1 if last else 1,
             source_evidence=self.file,**kwargs)
+        attach_required_photos(row, self.file)
         if review:
             m.ThicknessReadingReview.objects.create(company=self.company,reading=row,sequence=1,decision='valid',
                 representative=True,comparable=True,baseline_approved=baseline,reviewer=self.prof,reviewed_at=self.now,

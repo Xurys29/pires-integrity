@@ -2096,6 +2096,9 @@ class ThicknessReadingReview(ImmutableCompanyRecord):
                 raise ValidationError("Não existe proposta de correção nesta leitura.")
             if (self.baseline_approved or self.correction_approved) and not self.evidence_id:
                 raise ValidationError({"evidence": "Aprovação exige evidência."})
+            if self.decision == self.Decision.VALID:
+                from .services.calcs.evidencias_medicoes import validate_reading_evidence
+                validate_reading_evidence(r)
 
 
 class ThicknessCalculation(ImmutableCompanyRecord):

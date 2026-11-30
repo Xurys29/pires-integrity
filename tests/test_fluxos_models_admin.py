@@ -500,6 +500,11 @@ class FluxosModelsAdminTests(anterior.ThicknessAdminWorkflowTest):
             'position': self.position, 'series': self.series, 'point_revision': self.point_revision,
             'value': '9', 'unit': 'mm', 'sequence': 1, 'measured_at': self.now,
             'measured_by': self.inspector, 'origin': 'field'})
+        # Ausência de requisito é a variável deste cenário; evidências permanecem completas.
+        for purpose, file in [('point', self.point_file), ('reading', self.reading_file)]:
+            self._post_admin(m.InspectionPhoto, {'company': self.company,
+                'execution': reading.execution, 'point': self.point, 'reading': reading,
+                'file': file, 'purpose': purpose})
         self._review_event(reading)
         result = self._latest(reading)
         self.assertEqual(result.dimensional, 'pending')

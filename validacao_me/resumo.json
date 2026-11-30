@@ -1,0 +1,72 @@
+{
+  "inicio_utc": "2026-11-30T21:38:49.835268+00:00",
+  "python": "3.12.9 (main, Apr  8 2025, 01:41:13) [GCC 12.2.0]",
+  "commit": null,
+  "alteracoes_git": null,
+  "pacotes": {
+    "Django": "6.1.3",
+    "psycopg": "3.3.9",
+    "djangorestframework": "3.18.3",
+    "django-axes": "9.0.0"
+  },
+  "arquivos_sha256": {
+    "sistema_pires/models.py": "460fe63edec3467609a866270d14f452293715640cf362ab25fbca64114bd773",
+    "sistema_pires/admin.py": "de9ef5aae7db60ab73b3f65b48c567911f1e55efa301c914b6c1c8b671826302",
+    "sistema_pires/services/calcs/__init__.py": "1e9bbef1034793bd59e6f639c87aae3052775a11f482241c686fc2fde9a84364",
+    "sistema_pires/services/calcs/calculos_espessura.py": "583ce1e183e6a74cddbb9ecf9c5b128e38634001b6d9d8c31845264270445306",
+    "sistema_pires/services/calcs/consolidacao_inspecao.py": "ba2a481caa30b23764e0a2b9b481e359dda774a774f8cc15fbfd3127b27767ca",
+    "sistema_pires/services/calcs/evidencias_medicoes.py": "d6095bf8b1258686634341607fdbffe0f7967bfdd5a380ae145b7b0d71159c79",
+    "sistema_pires/services/calcs/historico_medicoes.py": "7aa596b410084124d9691ce533196da097cb11f336aae99b0f49c4abf4819cd9",
+    "sistema_pires/services/calcs/registro_medicoes.py": "2e0313d4e136aa39e9b77b3afb49cd8d6c9ebea2ddeb71514c275fa874dd8af2",
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/me_evidence_fixtures.py": "fde1b826fe7a3e309cd386581dbcbe09d410e66d55676ae63c9e13ec6726210a",
+    "tests/test_admin_pires.py": "9cc665ef251d47fbad1973649525a05c6a2da0a3649fc032c459d96a095dfff5",
+    "tests/test_calculos_espessura.py": "a34f170c97feff501cfd1a5f214f18b832bfe785ec4cdf38a44bb348c707cc6c",
+    "tests/test_ci.py": "19b469d0bf93e7bf68211f34dd5b3fb24ad414ab5bd45313d963aa6ab04b1d6b",
+    "tests/test_evidencias_seletor_me.py": "99f26454d8fc94ddc18967120c98b633c94769e2d5465d58e35066d8a1d85b99",
+    "tests/test_fluxo_thickness_admin.py": "7fbecb6cfd7d5cbeea93619bc4724d0b1a720e25b4b8413bc0d0a277e8761982",
+    "tests/test_fluxos_models_admin.py": "9dc161e00938849af5ccd0784b56a00466b900d8495f53de008205e5d66316c6",
+    "tests/test_procedimento_selecionavel.py": "be16114ab780fc2240ad5a857f2b4473172776aca42bb53f69aab9e19dfa41fe",
+    "tests/test_propriedades_calculos.py": "120bdef6e6458fc9e830b8f9662f9c8fab2138a9b1720436e1b21cba080d1287",
+    "tests/test_servicos_espessura.py": "e85009603fdfdd039e2984ee5dc737eeae1ca7093b3c69b1783d9a2db15425fe",
+    "tests/test_thickness_models.py": "41b90170d99ac06db442c5fcecd28d5db7764e77e421cfb114f8072bb64a68f4",
+    "tests/tests_models.py": "d35e49b64e54780170ca3bb20264156a5470c620f2a0038d5f32b0b6bb777ca3",
+    "sistema_pires/static/sistema_pires/admin/thickness_series.js": "7ba31e41b10ae3d0f93e02183cb6753f421b73cb1fa5cfb158be1eceea0d300f"
+  },
+  "banco": "postgresql",
+  "versao_banco": "PostgreSQL 18.4 on x86_64-windows, compiled by msvc-19.44.35227, 64-bit",
+  "execucoes": [
+    {
+      "nome": "regressoes",
+      "comando": [
+        "/usr/local/bin/python",
+        "manage.py",
+        "test",
+        "tests.test_fluxos_models_admin.FluxosModelsAdminTests.test_seletor_series_contextual",
+        "tests.test_fluxos_models_admin.FluxosModelsAdminTests.test_validacao_exige_fotos",
+        "--noinput",
+        "--verbosity",
+        "2"
+      ],
+      "codigo_saida": 0,
+      "log": "regressoes.log"
+    },
+    {
+      "nome": "suite_completa",
+      "comando": [
+        "/usr/local/bin/python",
+        "manage.py",
+        "test",
+        "tests",
+        "--noinput",
+        "--verbosity",
+        "2"
+      ],
+      "codigo_saida": 0,
+      "log": "suite_completa.log"
+    }
+  ],
+  "fim_utc": "2026-11-30T21:44:03.593039+00:00",
+  "resultado": "aprovado_nos_testes",
+  "aceite_tecnico": "pendente_da_engenharia"
+}

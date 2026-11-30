@@ -1,0 +1,898 @@
+PIRES INTEGRIDADE - VALIDACAO DO MODULO DE ESPESSURA
+=================================================================
+Inicio (UTC): 2026-11-30T21:38:49.835268+00:00
+Fim (UTC): 2026-11-30T21:44:03.593039+00:00
+Resultado: aprovado_nos_testes
+Aceite tecnico: pendente_da_engenharia
+
+AMBIENTE
+Python: 3.12.9 (main, Apr  8 2025, 01:41:13) [GCC 12.2.0]
+Banco: postgresql
+Versao do banco: PostgreSQL 18.4 on x86_64-windows, compiled by msvc-19.44.35227, 64-bit
+Django: 6.1.3
+psycopg: 3.3.9
+djangorestframework: 3.18.3
+django-axes: 9.0.0
+
+IDENTIFICACAO DO CODIGO
+Commit: Não disponível
+Alteracoes Git: Não disponível
+sistema_pires/models.py: 460fe63edec3467609a866270d14f452293715640cf362ab25fbca64114bd773
+sistema_pires/admin.py: de9ef5aae7db60ab73b3f65b48c567911f1e55efa301c914b6c1c8b671826302
+sistema_pires/services/calcs/__init__.py: 1e9bbef1034793bd59e6f639c87aae3052775a11f482241c686fc2fde9a84364
+sistema_pires/services/calcs/calculos_espessura.py: 583ce1e183e6a74cddbb9ecf9c5b128e38634001b6d9d8c31845264270445306
+sistema_pires/services/calcs/consolidacao_inspecao.py: ba2a481caa30b23764e0a2b9b481e359dda774a774f8cc15fbfd3127b27767ca
+sistema_pires/services/calcs/evidencias_medicoes.py: d6095bf8b1258686634341607fdbffe0f7967bfdd5a380ae145b7b0d71159c79
+sistema_pires/services/calcs/historico_medicoes.py: 7aa596b410084124d9691ce533196da097cb11f336aae99b0f49c4abf4819cd9
+sistema_pires/services/calcs/registro_medicoes.py: 2e0313d4e136aa39e9b77b3afb49cd8d6c9ebea2ddeb71514c275fa874dd8af2
+tests/__init__.py: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+tests/me_evidence_fixtures.py: fde1b826fe7a3e309cd386581dbcbe09d410e66d55676ae63c9e13ec6726210a
+tests/test_admin_pires.py: 9cc665ef251d47fbad1973649525a05c6a2da0a3649fc032c459d96a095dfff5
+tests/test_calculos_espessura.py: a34f170c97feff501cfd1a5f214f18b832bfe785ec4cdf38a44bb348c707cc6c
+tests/test_ci.py: 19b469d0bf93e7bf68211f34dd5b3fb24ad414ab5bd45313d963aa6ab04b1d6b
+tests/test_evidencias_seletor_me.py: 99f26454d8fc94ddc18967120c98b633c94769e2d5465d58e35066d8a1d85b99
+tests/test_fluxo_thickness_admin.py: 7fbecb6cfd7d5cbeea93619bc4724d0b1a720e25b4b8413bc0d0a277e8761982
+tests/test_fluxos_models_admin.py: 9dc161e00938849af5ccd0784b56a00466b900d8495f53de008205e5d66316c6
+tests/test_procedimento_selecionavel.py: be16114ab780fc2240ad5a857f2b4473172776aca42bb53f69aab9e19dfa41fe
+tests/test_propriedades_calculos.py: 120bdef6e6458fc9e830b8f9662f9c8fab2138a9b1720436e1b21cba080d1287
+tests/test_servicos_espessura.py: e85009603fdfdd039e2984ee5dc737eeae1ca7093b3c69b1783d9a2db15425fe
+tests/test_thickness_models.py: 41b90170d99ac06db442c5fcecd28d5db7764e77e421cfb114f8072bb64a68f4
+tests/tests_models.py: d35e49b64e54780170ca3bb20264156a5470c620f2a0038d5f32b0b6bb777ca3
+sistema_pires/static/sistema_pires/admin/thickness_series.js: 7ba31e41b10ae3d0f93e02183cb6753f421b73cb1fa5cfb158be1eceea0d300f
+
+=================================================================
+EXECUCAO: regressoes
+Comando: /usr/local/bin/python manage.py test tests.test_fluxos_models_admin.FluxosModelsAdminTests.test_seletor_series_contextual tests.test_fluxos_models_admin.FluxosModelsAdminTests.test_validacao_exige_fotos --noinput --verbosity 2
+Codigo de saida: 0
+-----------------------------------------------------------------
+Found 2 test(s).
+Creating test database for alias 'default' ('test_pires_dev')...
+Operations to perform:
+  Synchronize unmigrated apps: messages, postgres, rest_framework, staticfiles
+  Apply all migrations: admin, auth, axes, contenttypes, sessions, sistema_pires
+Synchronizing apps without migrations:
+  Creating tables...
+    Running deferred SQL...
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying auth.0001_initial... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying axes.0001_initial... OK
+  Applying axes.0002_auto_20151217_2044... OK
+  Applying axes.0003_auto_20160322_0929... OK
+  Applying axes.0004_auto_20181024_1538... OK
+  Applying axes.0005_remove_accessattempt_trusted... OK
+  Applying axes.0006_remove_accesslog_trusted... OK
+  Applying axes.0007_alter_accessattempt_unique_together... OK
+  Applying axes.0008_accessfailurelog... OK
+  Applying axes.0009_add_session_hash... OK
+  Applying axes.0010_accessattemptexpiration... OK
+  Applying sessions.0001_initial... OK
+  Applying sistema_pires.0001_initial... OK
+  Applying sistema_pires.0002_assetcomponent_measurementseries_and_more... OK
+System check identified no issues (0 silenced).
+test_seletor_series_contextual (tests.test_fluxos_models_admin.FluxosModelsAdminTests.test_seletor_series_contextual)
+Orquestra seleção contextual, distinta da validação ao salvar. ... [OK] Passo 01: entra como superusuário de demonstração no Admin.
+[OK] Passo 02: cadastra empresa, cliente, unidade, sistema, ativo e componente.
+[OK] Passo 03: registra inspetor e engenheiro fictícios, sem afirmar habilitação real.
+[OK] Passo 04: cria uma versão em TESTE, sem aprová-la ou configurar UUID em settings.
+[OK] Passo 05: envia arquivos de apoio e imagens; vincula o procedimento ao anexo.
+[OK] Passo 06: cria contrato, projeto e inclusão do ativo no escopo do projeto.
+[OK] Passo 07: identifica o instrumento; cada execução terá seu certificado de teste.
+[OK] Passo 08: cadastra desenho/revisão e ponto com localização física demonstrativa.
+[OK] Passo 09: identifica a posição angular que será a mesma nas três campanhas.
+[OK] Passo 10: escolhe o procedimento pelo campo da série, sem usar settings.
+[OK] Passo 11: cadastra requisito fictício aprovado de 8 mm, vigente desde a inicial.
+[OK] Passo 12: registra equivalência física/método/resolução, com decisão explícita.
+[OK] Passo de usabilidade: seletor de série não oferece série de outra posição.
+ok
+test_validacao_exige_fotos (tests.test_fluxos_models_admin.FluxosModelsAdminTests.test_validacao_exige_fotos)
+Orquestra bloqueio esperado para validação sem fotos obrigatórias. ... [OK] Passo 01: entra como superusuário de demonstração no Admin.
+[OK] Passo 02: cadastra empresa, cliente, unidade, sistema, ativo e componente.
+[OK] Passo 03: registra inspetor e engenheiro fictícios, sem afirmar habilitação real.
+[OK] Passo 04: cria uma versão em TESTE, sem aprová-la ou configurar UUID em settings.
+[OK] Passo 05: envia arquivos de apoio e imagens; vincula o procedimento ao anexo.
+[OK] Passo 06: cria contrato, projeto e inclusão do ativo no escopo do projeto.
+[OK] Passo 07: identifica o instrumento; cada execução terá seu certificado de teste.
+[OK] Passo 08: cadastra desenho/revisão e ponto com localização física demonstrativa.
+[OK] Passo 09: identifica a posição angular que será a mesma nas três campanhas.
+[OK] Passo 10: escolhe o procedimento pelo campo da série, sem usar settings.
+[OK] Passo 11: cadastra requisito fictício aprovado de 8 mm, vigente desde a inicial.
+[OK] Passo 12: registra equivalência física/método/resolução, com decisão explícita.
+[OK] Passo de preparo: cria execução atual e leitura ainda pendente pelo Admin.
+[OK] Passo de evidência: validar leitura sem fotos de ponto/leitura deve ser bloqueado.
+ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 6.868s
+
+OK
+Destroying test database for alias 'default' ('test_pires_dev')...
+
+
+=================================================================
+EXECUCAO: suite_completa
+Comando: /usr/local/bin/python manage.py test tests --noinput --verbosity 2
+Codigo de saida: 0
+-----------------------------------------------------------------
+Found 193 test(s).
+Creating test database for alias 'default' ('test_pires_dev')...
+Operations to perform:
+  Synchronize unmigrated apps: messages, postgres, rest_framework, staticfiles
+  Apply all migrations: admin, auth, axes, contenttypes, sessions, sistema_pires
+Synchronizing apps without migrations:
+  Creating tables...
+    Running deferred SQL...
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying auth.0001_initial... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying axes.0001_initial... OK
+  Applying axes.0002_auto_20151217_2044... OK
+  Applying axes.0003_auto_20160322_0929... OK
+  Applying axes.0004_auto_20181024_1538... OK
+  Applying axes.0005_remove_accessattempt_trusted... OK
+  Applying axes.0006_remove_accesslog_trusted... OK
+  Applying axes.0007_alter_accessattempt_unique_together... OK
+  Applying axes.0008_accessfailurelog... OK
+  Applying axes.0009_add_session_hash... OK
+  Applying axes.0010_accessattemptexpiration... OK
+  Applying sessions.0001_initial... OK
+  Applying sistema_pires.0001_initial... OK
+  Applying sistema_pires.0002_assetcomponent_measurementseries_and_more... OK
+System check identified no issues (0 silenced).
+test_all_add_pages_render_or_are_explicitly_blocked (tests.test_admin_pires.PiresAdminTests.test_all_add_pages_render_or_are_explicitly_blocked) ... ok
+test_all_sixty_models_registered (tests.test_admin_pires.PiresAdminTests.test_all_sixty_models_registered) ... ok
+test_approval_events_are_append_only (tests.test_admin_pires.PiresAdminTests.test_approval_events_are_append_only) ... ok
+test_calculation_cannot_be_created_manually (tests.test_admin_pires.PiresAdminTests.test_calculation_cannot_be_created_manually) ... ok
+test_client_and_unit_can_be_saved_in_one_admin_post (tests.test_admin_pires.PiresAdminTests.test_client_and_unit_can_be_saved_in_one_admin_post) ... ok
+test_delete_is_disabled_for_all_pires_models (tests.test_admin_pires.PiresAdminTests.test_delete_is_disabled_for_all_pires_models) ... ok
+test_editable_unit_inline_inherits_company_and_audits (tests.test_admin_pires.PiresAdminTests.test_editable_unit_inline_inherits_company_and_audits) ... ok
+test_existing_change_pages_render (tests.test_admin_pires.PiresAdminTests.test_existing_change_pages_render) ... ok
+test_file_change_page_does_not_publish_storage_url (tests.test_admin_pires.PiresAdminTests.test_file_change_page_does_not_publish_storage_url) ... ok
+test_file_metadata_computed_before_model_validation (tests.test_admin_pires.PiresAdminTests.test_file_metadata_computed_before_model_validation) ... ok
+test_file_rejects_false_pdf_extension (tests.test_admin_pires.PiresAdminTests.test_file_rejects_false_pdf_extension) ... ok
+test_immutable_reading_fields_are_not_editable (tests.test_admin_pires.PiresAdminTests.test_immutable_reading_fields_are_not_editable) ... ok
+test_new_parent_inline_validates_without_company_field (tests.test_admin_pires.PiresAdminTests.test_new_parent_inline_validates_without_company_field) ... ok
+test_staff_membership_limits_company_queryset (tests.test_admin_pires.PiresAdminTests.test_staff_membership_limits_company_queryset) ... ok
+test_staff_without_membership_sees_no_company_data (tests.test_admin_pires.PiresAdminTests.test_staff_without_membership_sees_no_company_data) ... ok
+test_staff_without_operational_mapping_cannot_write (tests.test_admin_pires.PiresAdminTests.test_staff_without_operational_mapping_cannot_write) ... ok
+test_upload_can_be_saved_through_admin (tests.test_admin_pires.PiresAdminTests.test_upload_can_be_saved_through_admin) ... ok
+test_workflow_fields_cannot_open_or_issue_without_services (tests.test_admin_pires.PiresAdminTests.test_workflow_fields_cannot_open_or_issue_without_services) ... ok
+test_admin_login_loads (tests.test_ci.HealthcheckTests.test_admin_login_loads) ... ok
+test_database_executes_query (tests.test_ci.HealthcheckTests.test_database_executes_query) ... ok
+test_rejects_post (tests.test_ci.HealthcheckTests.test_rejects_post) ... ok
+test_reports_database_failure (tests.test_ci.HealthcheckTests.test_reports_database_failure) ... ok
+test_reports_healthy_database (tests.test_ci.HealthcheckTests.test_reports_healthy_database) ... ok
+test_configuracao_invalida_bloqueia_sem_erro_500 (tests.test_evidencias_seletor_me.EvidenciasSeletorMETests.test_configuracao_invalida_bloqueia_sem_erro_500)
+Configuração incorreta produz ValidationError, sem desabilitar o bloqueio. ... ok
+test_endpoint_empresa_incompativel (tests.test_evidencias_seletor_me.EvidenciasSeletorMETests.test_endpoint_empresa_incompativel)
+Empresa diferente da posição não expõe séries. ... ok
+test_endpoint_filtra_posicao_empresa (tests.test_evidencias_seletor_me.EvidenciasSeletorMETests.test_endpoint_filtra_posicao_empresa)
+Consulta retorna somente séries da empresa e posição selecionadas. ... ok
+test_endpoint_nao_aceita_post (tests.test_evidencias_seletor_me.EvidenciasSeletorMETests.test_endpoint_nao_aceita_post)
+Endpoint de opções é somente leitura. ... ok
+test_endpoint_staff_sem_escrita (tests.test_evidencias_seletor_me.EvidenciasSeletorMETests.test_endpoint_staff_sem_escrita)
+Conta staff sem escrita operacional não consulta o endpoint de cadastro. ... ok
+test_endpoint_uuid_invalido (tests.test_evidencias_seletor_me.EvidenciasSeletorMETests.test_endpoint_uuid_invalido)
+UUID incompleto ou inválido não vira consulta ampla nem erro interno. ... ok
+test_fluxo_rascunho_upload_validacao (tests.test_evidencias_seletor_me.EvidenciasSeletorMETests.test_fluxo_rascunho_upload_validacao)
+Orquestra rascunho, bloqueios, complementação e validação. ... [OK] Passo 01: leitura sem fotos é salva como rascunho, sem validação.
+[OK] Passo 02: salvar aprovação diretamente também exige as duas fotos de campo.
+[OK] Passo 03: só foto do ponto não basta quando falta a foto da leitura.
+[OK] Passo 04: depois do upload faltante, a validação é aceita sem alterar a leitura.
+ok
+test_form_post_adulterado (tests.test_evidencias_seletor_me.EvidenciasSeletorMETests.test_form_post_adulterado)
+POST de série fora da posição é rejeitado pelo ModelForm mesmo sem JavaScript. ... ok
+test_form_sem_contexto_nao_oferece_series (tests.test_evidencias_seletor_me.EvidenciasSeletorMETests.test_form_sem_contexto_nao_oferece_series)
+Sem empresa/posição, campo começa vazio e inclui o código de atualização. ... ok
+test_foto_ilustrativa_nao_satisfaz_ponto (tests.test_evidencias_seletor_me.EvidenciasSeletorMETests.test_foto_ilustrativa_nao_satisfaz_ponto)
+Foto ilustrativa não substitui os propósitos obrigatórios. ... ok
+test_fotos_de_outra_leitura_nao_servem (tests.test_evidencias_seletor_me.EvidenciasSeletorMETests.test_fotos_de_outra_leitura_nao_servem)
+Evidências de uma leitura não aprovam outra por coincidirem no ponto. ... ok
+test_historico_documentado_sem_fotos_modernas (tests.test_evidencias_seletor_me.EvidenciasSeletorMETests.test_historico_documentado_sem_fotos_modernas)
+Histórico documentado pode ser revisado, sem virar referência inicial automaticamente. ... ok
+test_historico_referencia_exige_aprovacao_com_evidencia (tests.test_evidencias_seletor_me.EvidenciasSeletorMETests.test_historico_referencia_exige_aprovacao_com_evidencia)
+Aprovar referência inicial importada exige evidência na decisão técnica. ... ok
+test_historico_sem_origem_bloqueado (tests.test_evidencias_seletor_me.EvidenciasSeletorMETests.test_historico_sem_origem_bloqueado)
+Histórico sem origem documentada não passa na validação técnica. ... ok
+test_origem_nao_configurada_nao_recebe_dispensa (tests.test_evidencias_seletor_me.EvidenciasSeletorMETests.test_origem_nao_configurada_nao_recebe_dispensa)
+Política explícita incompleta não dispensa automaticamente outra origem. ... ok
+test_pdf_nao_se_passa_por_foto (tests.test_evidencias_seletor_me.EvidenciasSeletorMETests.test_pdf_nao_se_passa_por_foto)
+Documento PDF vinculado com propósito de foto não satisfaz evidência de imagem. ... ok
+test_pendente_e_invalida_nao_exigem_fotos (tests.test_evidencias_seletor_me.EvidenciasSeletorMETests.test_pendente_e_invalida_nao_exigem_fotos)
+Pendência/invalidação podem registrar falta de evidência sem aprovar a leitura. ... ok
+test_politica_especifica_procedimento (tests.test_evidencias_seletor_me.EvidenciasSeletorMETests.test_politica_especifica_procedimento)
+Exigências explícitas de serviço/origem governam a validação, sem regra global rígida. ... ok
+test_servico_nao_contorna_bloqueio (tests.test_evidencias_seletor_me.EvidenciasSeletorMETests.test_servico_nao_contorna_bloqueio)
+Serviço transacional rejeita aprovação sem evidências e não grava evento parcial. ... ok
+test_fluxo_completo_no_admin (tests.test_fluxo_thickness_admin.ThicknessAdminWorkflowTest.test_fluxo_completo_no_admin)
+Teste descoberto pelo Django: chama o orquestrador e exige todos os passos. ... [OK] Passo 01: entra como superusuário de demonstração no Admin.
+[OK] Passo 02: cadastra empresa, cliente, unidade, sistema, ativo e componente.
+[OK] Passo 03: registra inspetor e engenheiro fictícios, sem afirmar habilitação real.
+[OK] Passo 04: cria uma versão em TESTE, sem aprová-la ou configurar UUID em settings.
+[OK] Passo 05: envia arquivos de apoio e imagens; vincula o procedimento ao anexo.
+[OK] Passo 06: cria contrato, projeto e inclusão do ativo no escopo do projeto.
+[OK] Passo 07: identifica o instrumento; cada execução terá seu certificado de teste.
+[OK] Passo 08: cadastra desenho/revisão e ponto com localização física demonstrativa.
+[OK] Passo 09: identifica a posição angular que será a mesma nas três campanhas.
+[OK] Passo 10: escolhe o procedimento pelo campo da série, sem usar settings.
+[OK] Passo 11: cadastra requisito fictício aprovado de 8 mm, vigente desde a inicial.
+[OK] Passo 12: registra equivalência física/método/resolução, com decisão explícita.
+[OK] Passo 13: cria campanha/inspeção/execução histórica de 730 dias e instrumento.
+[OK] Passo 14: registra 10 mm e fotos; o cálculo nasce pendente antes da validação.
+[OK] Passo 15: valida os 10 mm e aprova sua utilização como referência inicial.
+[OK] Passo 16: cria uma segunda campanha/inspeção/execução, 365 dias antes da atual.
+[OK] Passo 17: registra 9,50 mm na mesma posição, mas em outra execução.
+[OK] Passo 18: valida 9,50 mm; CT/LT usam o mesmo par e projetam 1.095 dias.
+[OK] Passo 19: cria terceira campanha/inspeção/execução na data atual.
+[OK] Passo 20: registra 9 mm; não recebe resultado liberado antes de ser validada.
+[OK] Passo 21: valida a leitura atual pelo Admin, acionando o recálculo automaticamente.
+[OK] Passo 22: confere todas as referências e os resultados do exemplo do engenheiro.
+[OK] Passo 23: propõe 8,90 mm em nova linha; não apaga nem substitui sem aprovação.
+[OK] Passo 24: aprova formalmente a correção; novo cálculo resulta em 547 dias.
+[OK] Passo 25: prova preservação do original, auditoria e ausência de cálculo duplicado.
+ok
+test_acesso_atual (tests.test_fluxos_models_admin.FluxosModelsAdminTests.test_acesso_atual)
+Orquestra bloqueio de escrita de quatro perfis com vínculo ativo, ainda sem mapeamento operacional. ... [OK] Passo 01: entra como superusuário de demonstração no Admin.
+[OK] Passo 02: cadastra empresa, cliente, unidade, sistema, ativo e componente.
+[OK] Passo 03: registra inspetor e engenheiro fictícios, sem afirmar habilitação real.
+[OK] Passo 04: cria uma versão em TESTE, sem aprová-la ou configurar UUID em settings.
+[OK] Passo 05: envia arquivos de apoio e imagens; vincula o procedimento ao anexo.
+[OK] Passo 06: cria contrato, projeto e inclusão do ativo no escopo do projeto.
+[OK] Passo 07: identifica o instrumento; cada execução terá seu certificado de teste.
+[OK] Passo 08: cadastra desenho/revisão e ponto com localização física demonstrativa.
+[OK] Passo 09: identifica a posição angular que será a mesma nas três campanhas.
+[OK] Passo 10: escolhe o procedimento pelo campo da série, sem usar settings.
+[OK] Passo 11: cadastra requisito fictício aprovado de 8 mm, vigente desde a inicial.
+[OK] Passo 12: registra equivalência física/método/resolução, com decisão explícita.
+[OK] Passo de acesso: quatro perfis ficam sem escrita enquanto não houver mapeamento.
+ok
+test_aprovacao_exige_evidencia (tests.test_fluxos_models_admin.FluxosModelsAdminTests.test_aprovacao_exige_evidencia)
+Orquestra tentativa de aprovar referência inicial sem evidência. ... [OK] Passo 01: entra como superusuário de demonstração no Admin.
+[OK] Passo 02: cadastra empresa, cliente, unidade, sistema, ativo e componente.
+[OK] Passo 03: registra inspetor e engenheiro fictícios, sem afirmar habilitação real.
+[OK] Passo 04: cria uma versão em TESTE, sem aprová-la ou configurar UUID em settings.
+[OK] Passo 05: envia arquivos de apoio e imagens; vincula o procedimento ao anexo.
+[OK] Passo 06: cria contrato, projeto e inclusão do ativo no escopo do projeto.
+[OK] Passo 07: identifica o instrumento; cada execução terá seu certificado de teste.
+[OK] Passo 08: cadastra desenho/revisão e ponto com localização física demonstrativa.
+[OK] Passo 09: identifica a posição angular que será a mesma nas três campanhas.
+[OK] Passo 10: escolhe o procedimento pelo campo da série, sem usar settings.
+[OK] Passo 11: cadastra requisito fictício aprovado de 8 mm, vigente desde a inicial.
+[OK] Passo 12: registra equivalência física/método/resolução, com decisão explícita.
+[OK] Passo de preparo: cria execução atual e leitura ainda pendente pelo Admin.
+[OK] Passo de bloqueio: referência inicial exige evidência de aprovação.
+ok
+test_conclusao_nao_automatica (tests.test_fluxos_models_admin.FluxosModelsAdminTests.test_conclusao_nao_automatica)
+Orquestra separação entre cálculo e conclusão/emissão. ... [OK] Passo 01: entra como superusuário de demonstração no Admin.
+[OK] Passo 02: cadastra empresa, cliente, unidade, sistema, ativo e componente.
+[OK] Passo 03: registra inspetor e engenheiro fictícios, sem afirmar habilitação real.
+[OK] Passo 04: cria uma versão em TESTE, sem aprová-la ou configurar UUID em settings.
+[OK] Passo 05: envia arquivos de apoio e imagens; vincula o procedimento ao anexo.
+[OK] Passo 06: cria contrato, projeto e inclusão do ativo no escopo do projeto.
+[OK] Passo 07: identifica o instrumento; cada execução terá seu certificado de teste.
+[OK] Passo 08: cadastra desenho/revisão e ponto com localização física demonstrativa.
+[OK] Passo 09: identifica a posição angular que será a mesma nas três campanhas.
+[OK] Passo 10: escolhe o procedimento pelo campo da série, sem usar settings.
+[OK] Passo 11: cadastra requisito fictício aprovado de 8 mm, vigente desde a inicial.
+[OK] Passo 12: registra equivalência física/método/resolução, com decisão explícita.
+[OK] Passo 13: cria campanha/inspeção/execução histórica de 730 dias e instrumento.
+[OK] Passo 14: registra 10 mm e fotos; o cálculo nasce pendente antes da validação.
+[OK] Passo 15: valida os 10 mm e aprova sua utilização como referência inicial.
+[OK] Passo 16: cria uma segunda campanha/inspeção/execução, 365 dias antes da atual.
+[OK] Passo 17: registra 9,50 mm na mesma posição, mas em outra execução.
+[OK] Passo 18: valida 9,50 mm; CT/LT usam o mesmo par e projetam 1.095 dias.
+[OK] Passo 19: cria terceira campanha/inspeção/execução na data atual.
+[OK] Passo 20: registra 9 mm; não recebe resultado liberado antes de ser validada.
+[OK] Passo 21: valida a leitura atual pelo Admin, acionando o recálculo automaticamente.
+[OK] Passo de conclusão: resultado numérico não cria aprovação, RTI ou documento.
+ok
+test_historico_protegido (tests.test_fluxos_models_admin.FluxosModelsAdminTests.test_historico_protegido)
+Orquestra adulteração, edição de revisão e tentativa de exclusão. ... [OK] Passo 01: entra como superusuário de demonstração no Admin.
+[OK] Passo 02: cadastra empresa, cliente, unidade, sistema, ativo e componente.
+[OK] Passo 03: registra inspetor e engenheiro fictícios, sem afirmar habilitação real.
+[OK] Passo 04: cria uma versão em TESTE, sem aprová-la ou configurar UUID em settings.
+[OK] Passo 05: envia arquivos de apoio e imagens; vincula o procedimento ao anexo.
+[OK] Passo 06: cria contrato, projeto e inclusão do ativo no escopo do projeto.
+[OK] Passo 07: identifica o instrumento; cada execução terá seu certificado de teste.
+[OK] Passo 08: cadastra desenho/revisão e ponto com localização física demonstrativa.
+[OK] Passo 09: identifica a posição angular que será a mesma nas três campanhas.
+[OK] Passo 10: escolhe o procedimento pelo campo da série, sem usar settings.
+[OK] Passo 11: cadastra requisito fictício aprovado de 8 mm, vigente desde a inicial.
+[OK] Passo 12: registra equivalência física/método/resolução, com decisão explícita.
+[OK] Passo 13: cria campanha/inspeção/execução histórica de 730 dias e instrumento.
+[OK] Passo 14: registra 10 mm e fotos; o cálculo nasce pendente antes da validação.
+[OK] Passo 15: valida os 10 mm e aprova sua utilização como referência inicial.
+[OK] Passo 16: cria uma segunda campanha/inspeção/execução, 365 dias antes da atual.
+[OK] Passo 17: registra 9,50 mm na mesma posição, mas em outra execução.
+[OK] Passo 18: valida 9,50 mm; CT/LT usam o mesmo par e projetam 1.095 dias.
+[OK] Passo 19: cria terceira campanha/inspeção/execução na data atual.
+[OK] Passo 20: registra 9 mm; não recebe resultado liberado antes de ser validada.
+[OK] Passo 21: valida a leitura atual pelo Admin, acionando o recálculo automaticamente.
+[OK] Passo de proteção: POST adulterado não muda leitura e exclusão retorna 403.
+ok
+test_inline_atomico (tests.test_fluxos_models_admin.FluxosModelsAdminTests.test_inline_atomico)
+Orquestra erro de filho e reenvio válido do cadastro composto. ... [OK] Passo 01: entra como superusuário de demonstração no Admin.
+[OK] Passo 02: cadastra empresa, cliente, unidade, sistema, ativo e componente.
+[OK] Passo 03: registra inspetor e engenheiro fictícios, sem afirmar habilitação real.
+[OK] Passo 04: cria uma versão em TESTE, sem aprová-la ou configurar UUID em settings.
+[OK] Passo 05: envia arquivos de apoio e imagens; vincula o procedimento ao anexo.
+[OK] Passo 06: cria contrato, projeto e inclusão do ativo no escopo do projeto.
+[OK] Passo 07: identifica o instrumento; cada execução terá seu certificado de teste.
+[OK] Passo 08: cadastra desenho/revisão e ponto com localização física demonstrativa.
+[OK] Passo 09: identifica a posição angular que será a mesma nas três campanhas.
+[OK] Passo 10: escolhe o procedimento pelo campo da série, sem usar settings.
+[OK] Passo 11: cadastra requisito fictício aprovado de 8 mm, vigente desde a inicial.
+[OK] Passo 12: registra equivalência física/método/resolução, com decisão explícita.
+[OK] Passo de formulário: filho inválido impede salvar pai; correção salva ambos.
+ok
+test_invalidacao_e_revalidacao (tests.test_fluxos_models_admin.FluxosModelsAdminTests.test_invalidacao_e_revalidacao)
+Orquestra validação, invalidação e nova validação sem sobrescrever eventos. ... [OK] Passo 01: entra como superusuário de demonstração no Admin.
+[OK] Passo 02: cadastra empresa, cliente, unidade, sistema, ativo e componente.
+[OK] Passo 03: registra inspetor e engenheiro fictícios, sem afirmar habilitação real.
+[OK] Passo 04: cria uma versão em TESTE, sem aprová-la ou configurar UUID em settings.
+[OK] Passo 05: envia arquivos de apoio e imagens; vincula o procedimento ao anexo.
+[OK] Passo 06: cria contrato, projeto e inclusão do ativo no escopo do projeto.
+[OK] Passo 07: identifica o instrumento; cada execução terá seu certificado de teste.
+[OK] Passo 08: cadastra desenho/revisão e ponto com localização física demonstrativa.
+[OK] Passo 09: identifica a posição angular que será a mesma nas três campanhas.
+[OK] Passo 10: escolhe o procedimento pelo campo da série, sem usar settings.
+[OK] Passo 11: cadastra requisito fictício aprovado de 8 mm, vigente desde a inicial.
+[OK] Passo 12: registra equivalência física/método/resolução, com decisão explícita.
+[OK] Passo 13: cria campanha/inspeção/execução histórica de 730 dias e instrumento.
+[OK] Passo 14: registra 10 mm e fotos; o cálculo nasce pendente antes da validação.
+[OK] Passo 15: valida os 10 mm e aprova sua utilização como referência inicial.
+[OK] Passo 16: cria uma segunda campanha/inspeção/execução, 365 dias antes da atual.
+[OK] Passo 17: registra 9,50 mm na mesma posição, mas em outra execução.
+[OK] Passo 18: valida 9,50 mm; CT/LT usam o mesmo par e projetam 1.095 dias.
+[OK] Passo 19: cria terceira campanha/inspeção/execução na data atual.
+[OK] Passo 20: registra 9 mm; não recebe resultado liberado antes de ser validada.
+[OK] Passo 21: valida a leitura atual pelo Admin, acionando o recálculo automaticamente.
+[OK] Passo de revisão: invalida a leitura e retira seu resultado numérico atual.
+[OK] Passo de revisão: nova validação recompõe o cálculo sem editar revisões antigas.
+ok
+test_limite_mais_restritivo (tests.test_fluxos_models_admin.FluxosModelsAdminTests.test_limite_mais_restritivo)
+Orquestra conflito entre requisito da posição e limite do ativo. ... [OK] Passo 01: entra como superusuário de demonstração no Admin.
+[OK] Passo 02: cadastra empresa, cliente, unidade, sistema, ativo e componente.
+[OK] Passo 03: registra inspetor e engenheiro fictícios, sem afirmar habilitação real.
+[OK] Passo 04: cria uma versão em TESTE, sem aprová-la ou configurar UUID em settings.
+[OK] Passo 05: envia arquivos de apoio e imagens; vincula o procedimento ao anexo.
+[OK] Passo 06: cria contrato, projeto e inclusão do ativo no escopo do projeto.
+[OK] Passo 07: identifica o instrumento; cada execução terá seu certificado de teste.
+[OK] Passo 08: cadastra desenho/revisão e ponto com localização física demonstrativa.
+[OK] Passo 09: identifica a posição angular que será a mesma nas três campanhas.
+[OK] Passo 10: escolhe o procedimento pelo campo da série, sem usar settings.
+[OK] Passo 11: cadastra requisito fictício aprovado de 8 mm, vigente desde a inicial.
+[OK] Passo 12: registra equivalência física/método/resolução, com decisão explícita.
+[OK] Passo 13: cria campanha/inspeção/execução histórica de 730 dias e instrumento.
+[OK] Passo 14: registra 10 mm e fotos; o cálculo nasce pendente antes da validação.
+[OK] Passo 15: valida os 10 mm e aprova sua utilização como referência inicial.
+[OK] Passo 16: cria uma segunda campanha/inspeção/execução, 365 dias antes da atual.
+[OK] Passo 17: registra 9,50 mm na mesma posição, mas em outra execução.
+[OK] Passo 18: valida 9,50 mm; CT/LT usam o mesmo par e projetam 1.095 dias.
+[OK] Passo 19: cria terceira campanha/inspeção/execução na data atual.
+[OK] Passo 20: registra 9 mm; não recebe resultado liberado antes de ser validada.
+[OK] Passo 21: valida a leitura atual pelo Admin, acionando o recálculo automaticamente.
+[OK] Passo de conflito: requisito específico não reduz limite aplicável do ativo.
+ok
+test_nova_serie (tests.test_fluxos_models_admin.FluxosModelsAdminTests.test_nova_serie)
+Orquestra início de histórico para nova parede. ... [OK] Passo 01: entra como superusuário de demonstração no Admin.
+[OK] Passo 02: cadastra empresa, cliente, unidade, sistema, ativo e componente.
+[OK] Passo 03: registra inspetor e engenheiro fictícios, sem afirmar habilitação real.
+[OK] Passo 04: cria uma versão em TESTE, sem aprová-la ou configurar UUID em settings.
+[OK] Passo 05: envia arquivos de apoio e imagens; vincula o procedimento ao anexo.
+[OK] Passo 06: cria contrato, projeto e inclusão do ativo no escopo do projeto.
+[OK] Passo 07: identifica o instrumento; cada execução terá seu certificado de teste.
+[OK] Passo 08: cadastra desenho/revisão e ponto com localização física demonstrativa.
+[OK] Passo 09: identifica a posição angular que será a mesma nas três campanhas.
+[OK] Passo 10: escolhe o procedimento pelo campo da série, sem usar settings.
+[OK] Passo 11: cadastra requisito fictício aprovado de 8 mm, vigente desde a inicial.
+[OK] Passo 12: registra equivalência física/método/resolução, com decisão explícita.
+[OK] Passo 13: cria campanha/inspeção/execução histórica de 730 dias e instrumento.
+[OK] Passo 14: registra 10 mm e fotos; o cálculo nasce pendente antes da validação.
+[OK] Passo 15: valida os 10 mm e aprova sua utilização como referência inicial.
+[OK] Passo 16: cria uma segunda campanha/inspeção/execução, 365 dias antes da atual.
+[OK] Passo 17: registra 9,50 mm na mesma posição, mas em outra execução.
+[OK] Passo 18: valida 9,50 mm; CT/LT usam o mesmo par e projetam 1.095 dias.
+[OK] Passo 19: cria terceira campanha/inspeção/execução na data atual.
+[OK] Passo 20: registra 9 mm; não recebe resultado liberado antes de ser validada.
+[OK] Passo 21: valida a leitura atual pelo Admin, acionando o recálculo automaticamente.
+[OK] Passo de troca física: nova série vinculada à anterior não herda suas taxas.
+ok
+test_numerico_abaixo_limite (tests.test_fluxos_models_admin.FluxosModelsAdminTests.test_numerico_abaixo_limite)
+Orquestra leitura abaixo do requisito. ... [OK] Passo 01: entra como superusuário de demonstração no Admin.
+[OK] Passo 02: cadastra empresa, cliente, unidade, sistema, ativo e componente.
+[OK] Passo 03: registra inspetor e engenheiro fictícios, sem afirmar habilitação real.
+[OK] Passo 04: cria uma versão em TESTE, sem aprová-la ou configurar UUID em settings.
+[OK] Passo 05: envia arquivos de apoio e imagens; vincula o procedimento ao anexo.
+[OK] Passo 06: cria contrato, projeto e inclusão do ativo no escopo do projeto.
+[OK] Passo 07: identifica o instrumento; cada execução terá seu certificado de teste.
+[OK] Passo 08: cadastra desenho/revisão e ponto com localização física demonstrativa.
+[OK] Passo 09: identifica a posição angular que será a mesma nas três campanhas.
+[OK] Passo 10: escolhe o procedimento pelo campo da série, sem usar settings.
+[OK] Passo 11: cadastra requisito fictício aprovado de 8 mm, vigente desde a inicial.
+[OK] Passo 12: registra equivalência física/método/resolução, com decisão explícita.
+[OK] Passo numérico: atual abaixo da requerida não recebe projeção de vida futura.
+ok
+test_numerico_intervalos_irregulares (tests.test_fluxos_models_admin.FluxosModelsAdminTests.test_numerico_intervalos_irregulares)
+Orquestra campanhas em intervalos reais diferentes de um ano. ... [OK] Passo 01: entra como superusuário de demonstração no Admin.
+[OK] Passo 02: cadastra empresa, cliente, unidade, sistema, ativo e componente.
+[OK] Passo 03: registra inspetor e engenheiro fictícios, sem afirmar habilitação real.
+[OK] Passo 04: cria uma versão em TESTE, sem aprová-la ou configurar UUID em settings.
+[OK] Passo 05: envia arquivos de apoio e imagens; vincula o procedimento ao anexo.
+[OK] Passo 06: cria contrato, projeto e inclusão do ativo no escopo do projeto.
+[OK] Passo 07: identifica o instrumento; cada execução terá seu certificado de teste.
+[OK] Passo 08: cadastra desenho/revisão e ponto com localização física demonstrativa.
+[OK] Passo 09: identifica a posição angular que será a mesma nas três campanhas.
+[OK] Passo 10: escolhe o procedimento pelo campo da série, sem usar settings.
+[OK] Passo 11: cadastra requisito fictício aprovado de 8 mm, vigente desde a inicial.
+[OK] Passo 12: registra equivalência física/método/resolução, com decisão explícita.
+[OK] Passo numérico: intervalos de 389/47 dias e perda pequena com precisão integral.
+ok
+test_numerico_no_limite (tests.test_fluxos_models_admin.FluxosModelsAdminTests.test_numerico_no_limite)
+Orquestra leitura exatamente no requisito. ... [OK] Passo 01: entra como superusuário de demonstração no Admin.
+[OK] Passo 02: cadastra empresa, cliente, unidade, sistema, ativo e componente.
+[OK] Passo 03: registra inspetor e engenheiro fictícios, sem afirmar habilitação real.
+[OK] Passo 04: cria uma versão em TESTE, sem aprová-la ou configurar UUID em settings.
+[OK] Passo 05: envia arquivos de apoio e imagens; vincula o procedimento ao anexo.
+[OK] Passo 06: cria contrato, projeto e inclusão do ativo no escopo do projeto.
+[OK] Passo 07: identifica o instrumento; cada execução terá seu certificado de teste.
+[OK] Passo 08: cadastra desenho/revisão e ponto com localização física demonstrativa.
+[OK] Passo 09: identifica a posição angular que será a mesma nas três campanhas.
+[OK] Passo 10: escolhe o procedimento pelo campo da série, sem usar settings.
+[OK] Passo 11: cadastra requisito fictício aprovado de 8 mm, vigente desde a inicial.
+[OK] Passo 12: registra equivalência física/método/resolução, com decisão explícita.
+[OK] Passo numérico: atual igual à requerida tem saldo zero e nenhuma vida futura.
+ok
+test_numerico_taxa_zero (tests.test_fluxos_models_admin.FluxosModelsAdminTests.test_numerico_taxa_zero)
+Orquestra estabilidade de espessura pelo Admin. ... [OK] Passo 01: entra como superusuário de demonstração no Admin.
+[OK] Passo 02: cadastra empresa, cliente, unidade, sistema, ativo e componente.
+[OK] Passo 03: registra inspetor e engenheiro fictícios, sem afirmar habilitação real.
+[OK] Passo 04: cria uma versão em TESTE, sem aprová-la ou configurar UUID em settings.
+[OK] Passo 05: envia arquivos de apoio e imagens; vincula o procedimento ao anexo.
+[OK] Passo 06: cria contrato, projeto e inclusão do ativo no escopo do projeto.
+[OK] Passo 07: identifica o instrumento; cada execução terá seu certificado de teste.
+[OK] Passo 08: cadastra desenho/revisão e ponto com localização física demonstrativa.
+[OK] Passo 09: identifica a posição angular que será a mesma nas três campanhas.
+[OK] Passo 10: escolhe o procedimento pelo campo da série, sem usar settings.
+[OK] Passo 11: cadastra requisito fictício aprovado de 8 mm, vigente desde a inicial.
+[OK] Passo 12: registra equivalência física/método/resolução, com decisão explícita.
+[OK] Passo numérico: espessura estável não divide por zero nem projeta infinito.
+ok
+test_numerico_taxas_distintas (tests.test_fluxos_models_admin.FluxosModelsAdminTests.test_numerico_taxas_distintas)
+Orquestra dados variáveis e compara com cálculo racional independente. ... [OK] Passo 01: entra como superusuário de demonstração no Admin.
+[OK] Passo 02: cadastra empresa, cliente, unidade, sistema, ativo e componente.
+[OK] Passo 03: registra inspetor e engenheiro fictícios, sem afirmar habilitação real.
+[OK] Passo 04: cria uma versão em TESTE, sem aprová-la ou configurar UUID em settings.
+[OK] Passo 05: envia arquivos de apoio e imagens; vincula o procedimento ao anexo.
+[OK] Passo 06: cria contrato, projeto e inclusão do ativo no escopo do projeto.
+[OK] Passo 07: identifica o instrumento; cada execução terá seu certificado de teste.
+[OK] Passo 08: cadastra desenho/revisão e ponto com localização física demonstrativa.
+[OK] Passo 09: identifica a posição angular que será a mesma nas três campanhas.
+[OK] Passo 10: escolhe o procedimento pelo campo da série, sem usar settings.
+[OK] Passo 11: cadastra requisito fictício aprovado de 8 mm, vigente desde a inicial.
+[OK] Passo 12: registra equivalência física/método/resolução, com decisão explícita.
+[OK] Passo numérico: intervalos de 700/103 dias e taxas diferentes das do exemplo.
+ok
+test_prioridade_requisitos (tests.test_fluxos_models_admin.FluxosModelsAdminTests.test_prioridade_requisitos)
+Orquestra requisito geral e específico compatíveis. ... [OK] Passo 01: entra como superusuário de demonstração no Admin.
+[OK] Passo 02: cadastra empresa, cliente, unidade, sistema, ativo e componente.
+[OK] Passo 03: registra inspetor e engenheiro fictícios, sem afirmar habilitação real.
+[OK] Passo 04: cria uma versão em TESTE, sem aprová-la ou configurar UUID em settings.
+[OK] Passo 05: envia arquivos de apoio e imagens; vincula o procedimento ao anexo.
+[OK] Passo 06: cria contrato, projeto e inclusão do ativo no escopo do projeto.
+[OK] Passo 07: identifica o instrumento; cada execução terá seu certificado de teste.
+[OK] Passo 08: cadastra desenho/revisão e ponto com localização física demonstrativa.
+[OK] Passo 09: identifica a posição angular que será a mesma nas três campanhas.
+[OK] Passo 10: escolhe o procedimento pelo campo da série, sem usar settings.
+[OK] Passo 11: cadastra requisito fictício aprovado de 8 mm, vigente desde a inicial.
+[OK] Passo 12: registra equivalência física/método/resolução, com decisão explícita.
+[OK] Passo de escopo: requisito da posição prevalece sem contrariar limite do ativo.
+ok
+test_quebra_comparabilidade (tests.test_fluxos_models_admin.FluxosModelsAdminTests.test_quebra_comparabilidade)
+Orquestra interrupção de taxas após quebra documentada. ... [OK] Passo 01: entra como superusuário de demonstração no Admin.
+[OK] Passo 02: cadastra empresa, cliente, unidade, sistema, ativo e componente.
+[OK] Passo 03: registra inspetor e engenheiro fictícios, sem afirmar habilitação real.
+[OK] Passo 04: cria uma versão em TESTE, sem aprová-la ou configurar UUID em settings.
+[OK] Passo 05: envia arquivos de apoio e imagens; vincula o procedimento ao anexo.
+[OK] Passo 06: cria contrato, projeto e inclusão do ativo no escopo do projeto.
+[OK] Passo 07: identifica o instrumento; cada execução terá seu certificado de teste.
+[OK] Passo 08: cadastra desenho/revisão e ponto com localização física demonstrativa.
+[OK] Passo 09: identifica a posição angular que será a mesma nas três campanhas.
+[OK] Passo 10: escolhe o procedimento pelo campo da série, sem usar settings.
+[OK] Passo 11: cadastra requisito fictício aprovado de 8 mm, vigente desde a inicial.
+[OK] Passo 12: registra equivalência física/método/resolução, com decisão explícita.
+[OK] Passo 13: cria campanha/inspeção/execução histórica de 730 dias e instrumento.
+[OK] Passo 14: registra 10 mm e fotos; o cálculo nasce pendente antes da validação.
+[OK] Passo 15: valida os 10 mm e aprova sua utilização como referência inicial.
+[OK] Passo 16: cria uma segunda campanha/inspeção/execução, 365 dias antes da atual.
+[OK] Passo 17: registra 9,50 mm na mesma posição, mas em outra execução.
+[OK] Passo 18: valida 9,50 mm; CT/LT usam o mesmo par e projetam 1.095 dias.
+[OK] Passo 19: cria terceira campanha/inspeção/execução na data atual.
+[OK] Passo 20: registra 9 mm; não recebe resultado liberado antes de ser validada.
+[OK] Passo 21: valida a leitura atual pelo Admin, acionando o recálculo automaticamente.
+[OK] Passo de descontinuidade: decisão não comparável suspende taxas do histórico.
+ok
+test_recalculo_dependencias (tests.test_fluxos_models_admin.FluxosModelsAdminTests.test_recalculo_dependencias)
+Orquestra mudança na referência usada por cálculo posterior. ... [OK] Passo 01: entra como superusuário de demonstração no Admin.
+[OK] Passo 02: cadastra empresa, cliente, unidade, sistema, ativo e componente.
+[OK] Passo 03: registra inspetor e engenheiro fictícios, sem afirmar habilitação real.
+[OK] Passo 04: cria uma versão em TESTE, sem aprová-la ou configurar UUID em settings.
+[OK] Passo 05: envia arquivos de apoio e imagens; vincula o procedimento ao anexo.
+[OK] Passo 06: cria contrato, projeto e inclusão do ativo no escopo do projeto.
+[OK] Passo 07: identifica o instrumento; cada execução terá seu certificado de teste.
+[OK] Passo 08: cadastra desenho/revisão e ponto com localização física demonstrativa.
+[OK] Passo 09: identifica a posição angular que será a mesma nas três campanhas.
+[OK] Passo 10: escolhe o procedimento pelo campo da série, sem usar settings.
+[OK] Passo 11: cadastra requisito fictício aprovado de 8 mm, vigente desde a inicial.
+[OK] Passo 12: registra equivalência física/método/resolução, com decisão explícita.
+[OK] Passo 13: cria campanha/inspeção/execução histórica de 730 dias e instrumento.
+[OK] Passo 14: registra 10 mm e fotos; o cálculo nasce pendente antes da validação.
+[OK] Passo 15: valida os 10 mm e aprova sua utilização como referência inicial.
+[OK] Passo 16: cria uma segunda campanha/inspeção/execução, 365 dias antes da atual.
+[OK] Passo 17: registra 9,50 mm na mesma posição, mas em outra execução.
+[OK] Passo 18: valida 9,50 mm; CT/LT usam o mesmo par e projetam 1.095 dias.
+[OK] Passo 19: cria terceira campanha/inspeção/execução na data atual.
+[OK] Passo 20: registra 9 mm; não recebe resultado liberado antes de ser validada.
+[OK] Passo 21: valida a leitura atual pelo Admin, acionando o recálculo automaticamente.
+[OK] Passo de dependência: invalidar a anterior recalcula a referência da atual.
+ok
+test_relacoes_e_seletores (tests.test_fluxos_models_admin.FluxosModelsAdminTests.test_relacoes_e_seletores)
+Orquestra incompatibilidades e filtro de procedimento. ... [OK] Passo 01: entra como superusuário de demonstração no Admin.
+[OK] Passo 02: cadastra empresa, cliente, unidade, sistema, ativo e componente.
+[OK] Passo 03: registra inspetor e engenheiro fictícios, sem afirmar habilitação real.
+[OK] Passo 04: cria uma versão em TESTE, sem aprová-la ou configurar UUID em settings.
+[OK] Passo 05: envia arquivos de apoio e imagens; vincula o procedimento ao anexo.
+[OK] Passo 06: cria contrato, projeto e inclusão do ativo no escopo do projeto.
+[OK] Passo 07: identifica o instrumento; cada execução terá seu certificado de teste.
+[OK] Passo 08: cadastra desenho/revisão e ponto com localização física demonstrativa.
+[OK] Passo 09: identifica a posição angular que será a mesma nas três campanhas.
+[OK] Passo 10: escolhe o procedimento pelo campo da série, sem usar settings.
+[OK] Passo 11: cadastra requisito fictício aprovado de 8 mm, vigente desde a inicial.
+[OK] Passo 12: registra equivalência física/método/resolução, com decisão explícita.
+[OK] Passo de bloqueio: POST com unidade de outra empresa não salva o sistema.
+[OK] Passo de seleção: formulário da série exclui procedimento de outra empresa.
+[OK] Passo de preparo: cria execução atual e leitura ainda pendente pelo Admin.
+[OK] Passo de bloqueio: formulário rejeita série pertencente a outra posição.
+[OK] Passo de seleção contextual: editar leitura não oferece revisão de outro ponto.
+ok
+test_renomeacao (tests.test_fluxos_models_admin.FluxosModelsAdminTests.test_renomeacao)
+Orquestra renomeação sem ruptura da identidade física. ... [OK] Passo 01: entra como superusuário de demonstração no Admin.
+[OK] Passo 02: cadastra empresa, cliente, unidade, sistema, ativo e componente.
+[OK] Passo 03: registra inspetor e engenheiro fictícios, sem afirmar habilitação real.
+[OK] Passo 04: cria uma versão em TESTE, sem aprová-la ou configurar UUID em settings.
+[OK] Passo 05: envia arquivos de apoio e imagens; vincula o procedimento ao anexo.
+[OK] Passo 06: cria contrato, projeto e inclusão do ativo no escopo do projeto.
+[OK] Passo 07: identifica o instrumento; cada execução terá seu certificado de teste.
+[OK] Passo 08: cadastra desenho/revisão e ponto com localização física demonstrativa.
+[OK] Passo 09: identifica a posição angular que será a mesma nas três campanhas.
+[OK] Passo 10: escolhe o procedimento pelo campo da série, sem usar settings.
+[OK] Passo 11: cadastra requisito fictício aprovado de 8 mm, vigente desde a inicial.
+[OK] Passo 12: registra equivalência física/método/resolução, com decisão explícita.
+[OK] Passo 13: cria campanha/inspeção/execução histórica de 730 dias e instrumento.
+[OK] Passo 14: registra 10 mm e fotos; o cálculo nasce pendente antes da validação.
+[OK] Passo 15: valida os 10 mm e aprova sua utilização como referência inicial.
+[OK] Passo 16: cria uma segunda campanha/inspeção/execução, 365 dias antes da atual.
+[OK] Passo 17: registra 9,50 mm na mesma posição, mas em outra execução.
+[OK] Passo 18: valida 9,50 mm; CT/LT usam o mesmo par e projetam 1.095 dias.
+[OK] Passo 19: cria terceira campanha/inspeção/execução na data atual.
+[OK] Passo 20: registra 9 mm; não recebe resultado liberado antes de ser validada.
+[OK] Passo 21: valida a leitura atual pelo Admin, acionando o recálculo automaticamente.
+[OK] Passo de identidade: alterar nome de exibição conserva série, leituras e posição.
+ok
+test_repeticoes (tests.test_fluxos_models_admin.FluxosModelsAdminTests.test_repeticoes)
+Orquestra seleção de mínimo válido, sem média ou descarte de dados. ... [OK] Passo 01: entra como superusuário de demonstração no Admin.
+[OK] Passo 02: cadastra empresa, cliente, unidade, sistema, ativo e componente.
+[OK] Passo 03: registra inspetor e engenheiro fictícios, sem afirmar habilitação real.
+[OK] Passo 04: cria uma versão em TESTE, sem aprová-la ou configurar UUID em settings.
+[OK] Passo 05: envia arquivos de apoio e imagens; vincula o procedimento ao anexo.
+[OK] Passo 06: cria contrato, projeto e inclusão do ativo no escopo do projeto.
+[OK] Passo 07: identifica o instrumento; cada execução terá seu certificado de teste.
+[OK] Passo 08: cadastra desenho/revisão e ponto com localização física demonstrativa.
+[OK] Passo 09: identifica a posição angular que será a mesma nas três campanhas.
+[OK] Passo 10: escolhe o procedimento pelo campo da série, sem usar settings.
+[OK] Passo 11: cadastra requisito fictício aprovado de 8 mm, vigente desde a inicial.
+[OK] Passo 12: registra equivalência física/método/resolução, com decisão explícita.
+[OK] Passo 13: cria campanha/inspeção/execução histórica de 730 dias e instrumento.
+[OK] Passo 14: registra 10 mm e fotos; o cálculo nasce pendente antes da validação.
+[OK] Passo 15: valida os 10 mm e aprova sua utilização como referência inicial.
+[OK] Passo 16: cria uma segunda campanha/inspeção/execução, 365 dias antes da atual.
+[OK] Passo 17: registra 9,50 mm na mesma posição, mas em outra execução.
+[OK] Passo 18: valida 9,50 mm; CT/LT usam o mesmo par e projetam 1.095 dias.
+[OK] Passo 19: cria terceira campanha/inspeção/execução na data atual.
+[OK] Passo 20: registra 9 mm; não recebe resultado liberado antes de ser validada.
+[OK] Passo 21: valida a leitura atual pelo Admin, acionando o recálculo automaticamente.
+[OK] Passo de repetição: leitura menor pendente não substitui; validada passa a governar.
+ok
+test_requisito_ausente (tests.test_fluxos_models_admin.FluxosModelsAdminTests.test_requisito_ausente)
+Orquestra cálculo pendente por ausência de espessura requerida. ... [OK] Passo 01: entra como superusuário de demonstração no Admin.
+[OK] Passo 02: cadastra empresa, cliente, unidade, sistema, ativo e componente.
+[OK] Passo 03: registra inspetor e engenheiro fictícios, sem afirmar habilitação real.
+[OK] Passo 04: cria uma versão em TESTE, sem aprová-la ou configurar UUID em settings.
+[OK] Passo 05: envia arquivos de apoio e imagens; vincula o procedimento ao anexo.
+[OK] Passo 06: cria contrato, projeto e inclusão do ativo no escopo do projeto.
+[OK] Passo 07: identifica o instrumento; cada execução terá seu certificado de teste.
+[OK] Passo 08: cadastra desenho/revisão e ponto com localização física demonstrativa.
+[OK] Passo 09: identifica a posição angular que será a mesma nas três campanhas.
+[OK] Passo 10: escolhe o procedimento pelo campo da série, sem usar settings.
+[OK] Passo de ausência: posição sem requisito não recebe saldo ou vida automática.
+ok
+test_requisito_expirado (tests.test_fluxos_models_admin.FluxosModelsAdminTests.test_requisito_expirado)
+Orquestra requisito expirado e cálculo atual pendente. ... [OK] Passo 01: entra como superusuário de demonstração no Admin.
+[OK] Passo 02: cadastra empresa, cliente, unidade, sistema, ativo e componente.
+[OK] Passo 03: registra inspetor e engenheiro fictícios, sem afirmar habilitação real.
+[OK] Passo 04: cria uma versão em TESTE, sem aprová-la ou configurar UUID em settings.
+[OK] Passo 05: envia arquivos de apoio e imagens; vincula o procedimento ao anexo.
+[OK] Passo 06: cria contrato, projeto e inclusão do ativo no escopo do projeto.
+[OK] Passo 07: identifica o instrumento; cada execução terá seu certificado de teste.
+[OK] Passo 08: cadastra desenho/revisão e ponto com localização física demonstrativa.
+[OK] Passo 09: identifica a posição angular que será a mesma nas três campanhas.
+[OK] Passo 10: escolhe o procedimento pelo campo da série, sem usar settings.
+[OK] Passo de vigência: requisito expirado não pode governar medição atual.
+[OK] Passo de ausência: posição sem requisito não recebe saldo ou vida automática.
+ok
+test_requisitos_conflitantes (tests.test_fluxos_models_admin.FluxosModelsAdminTests.test_requisitos_conflitantes)
+Orquestra sobreposição e recálculo pendente. ... [OK] Passo 01: entra como superusuário de demonstração no Admin.
+[OK] Passo 02: cadastra empresa, cliente, unidade, sistema, ativo e componente.
+[OK] Passo 03: registra inspetor e engenheiro fictícios, sem afirmar habilitação real.
+[OK] Passo 04: cria uma versão em TESTE, sem aprová-la ou configurar UUID em settings.
+[OK] Passo 05: envia arquivos de apoio e imagens; vincula o procedimento ao anexo.
+[OK] Passo 06: cria contrato, projeto e inclusão do ativo no escopo do projeto.
+[OK] Passo 07: identifica o instrumento; cada execução terá seu certificado de teste.
+[OK] Passo 08: cadastra desenho/revisão e ponto com localização física demonstrativa.
+[OK] Passo 09: identifica a posição angular que será a mesma nas três campanhas.
+[OK] Passo 10: escolhe o procedimento pelo campo da série, sem usar settings.
+[OK] Passo 11: cadastra requisito fictício aprovado de 8 mm, vigente desde a inicial.
+[OK] Passo 12: registra equivalência física/método/resolução, com decisão explícita.
+[OK] Passo 13: cria campanha/inspeção/execução histórica de 730 dias e instrumento.
+[OK] Passo 14: registra 10 mm e fotos; o cálculo nasce pendente antes da validação.
+[OK] Passo 15: valida os 10 mm e aprova sua utilização como referência inicial.
+[OK] Passo 16: cria uma segunda campanha/inspeção/execução, 365 dias antes da atual.
+[OK] Passo 17: registra 9,50 mm na mesma posição, mas em outra execução.
+[OK] Passo 18: valida 9,50 mm; CT/LT usam o mesmo par e projetam 1.095 dias.
+[OK] Passo 19: cria terceira campanha/inspeção/execução na data atual.
+[OK] Passo 20: registra 9 mm; não recebe resultado liberado antes de ser validada.
+[OK] Passo 21: valida a leitura atual pelo Admin, acionando o recálculo automaticamente.
+[OK] Passo de requisito: aprova sobreposição no mesmo escopo e exige cálculo pendente.
+ok
+test_retorno (tests.test_fluxos_models_admin.FluxosModelsAdminTests.test_retorno)
+Orquestra retorno vinculado à mesma inspeção. ... [OK] Passo 01: entra como superusuário de demonstração no Admin.
+[OK] Passo 02: cadastra empresa, cliente, unidade, sistema, ativo e componente.
+[OK] Passo 03: registra inspetor e engenheiro fictícios, sem afirmar habilitação real.
+[OK] Passo 04: cria uma versão em TESTE, sem aprová-la ou configurar UUID em settings.
+[OK] Passo 05: envia arquivos de apoio e imagens; vincula o procedimento ao anexo.
+[OK] Passo 06: cria contrato, projeto e inclusão do ativo no escopo do projeto.
+[OK] Passo 07: identifica o instrumento; cada execução terá seu certificado de teste.
+[OK] Passo 08: cadastra desenho/revisão e ponto com localização física demonstrativa.
+[OK] Passo 09: identifica a posição angular que será a mesma nas três campanhas.
+[OK] Passo 10: escolhe o procedimento pelo campo da série, sem usar settings.
+[OK] Passo 11: cadastra requisito fictício aprovado de 8 mm, vigente desde a inicial.
+[OK] Passo 12: registra equivalência física/método/resolução, com decisão explícita.
+[OK] Passo de preparo: cria execução atual e leitura ainda pendente pelo Admin.
+[OK] Passo de retorno: complementação preserva inspeção e execução originais.
+ok
+test_seletor_series_contextual (tests.test_fluxos_models_admin.FluxosModelsAdminTests.test_seletor_series_contextual)
+Orquestra seleção contextual, distinta da validação ao salvar. ... [OK] Passo 01: entra como superusuário de demonstração no Admin.
+[OK] Passo 02: cadastra empresa, cliente, unidade, sistema, ativo e componente.
+[OK] Passo 03: registra inspetor e engenheiro fictícios, sem afirmar habilitação real.
+[OK] Passo 04: cria uma versão em TESTE, sem aprová-la ou configurar UUID em settings.
+[OK] Passo 05: envia arquivos de apoio e imagens; vincula o procedimento ao anexo.
+[OK] Passo 06: cria contrato, projeto e inclusão do ativo no escopo do projeto.
+[OK] Passo 07: identifica o instrumento; cada execução terá seu certificado de teste.
+[OK] Passo 08: cadastra desenho/revisão e ponto com localização física demonstrativa.
+[OK] Passo 09: identifica a posição angular que será a mesma nas três campanhas.
+[OK] Passo 10: escolhe o procedimento pelo campo da série, sem usar settings.
+[OK] Passo 11: cadastra requisito fictício aprovado de 8 mm, vigente desde a inicial.
+[OK] Passo 12: registra equivalência física/método/resolução, com decisão explícita.
+[OK] Passo de usabilidade: seletor de série não oferece série de outra posição.
+ok
+test_validacao_exige_fotos (tests.test_fluxos_models_admin.FluxosModelsAdminTests.test_validacao_exige_fotos)
+Orquestra bloqueio esperado para validação sem fotos obrigatórias. ... [OK] Passo 01: entra como superusuário de demonstração no Admin.
+[OK] Passo 02: cadastra empresa, cliente, unidade, sistema, ativo e componente.
+[OK] Passo 03: registra inspetor e engenheiro fictícios, sem afirmar habilitação real.
+[OK] Passo 04: cria uma versão em TESTE, sem aprová-la ou configurar UUID em settings.
+[OK] Passo 05: envia arquivos de apoio e imagens; vincula o procedimento ao anexo.
+[OK] Passo 06: cria contrato, projeto e inclusão do ativo no escopo do projeto.
+[OK] Passo 07: identifica o instrumento; cada execução terá seu certificado de teste.
+[OK] Passo 08: cadastra desenho/revisão e ponto com localização física demonstrativa.
+[OK] Passo 09: identifica a posição angular que será a mesma nas três campanhas.
+[OK] Passo 10: escolhe o procedimento pelo campo da série, sem usar settings.
+[OK] Passo 11: cadastra requisito fictício aprovado de 8 mm, vigente desde a inicial.
+[OK] Passo 12: registra equivalência física/método/resolução, com decisão explícita.
+[OK] Passo de preparo: cria execução atual e leitura ainda pendente pelo Admin.
+[OK] Passo de evidência: validar leitura sem fotos de ponto/leitura deve ser bloqueado.
+ok
+test_versao_procedimento (tests.test_fluxos_models_admin.FluxosModelsAdminTests.test_versao_procedimento)
+Orquestra troca de versão e preservação do resultado anterior. ... [OK] Passo 01: entra como superusuário de demonstração no Admin.
+[OK] Passo 02: cadastra empresa, cliente, unidade, sistema, ativo e componente.
+[OK] Passo 03: registra inspetor e engenheiro fictícios, sem afirmar habilitação real.
+[OK] Passo 04: cria uma versão em TESTE, sem aprová-la ou configurar UUID em settings.
+[OK] Passo 05: envia arquivos de apoio e imagens; vincula o procedimento ao anexo.
+[OK] Passo 06: cria contrato, projeto e inclusão do ativo no escopo do projeto.
+[OK] Passo 07: identifica o instrumento; cada execução terá seu certificado de teste.
+[OK] Passo 08: cadastra desenho/revisão e ponto com localização física demonstrativa.
+[OK] Passo 09: identifica a posição angular que será a mesma nas três campanhas.
+[OK] Passo 10: escolhe o procedimento pelo campo da série, sem usar settings.
+[OK] Passo 11: cadastra requisito fictício aprovado de 8 mm, vigente desde a inicial.
+[OK] Passo 12: registra equivalência física/método/resolução, com decisão explícita.
+[OK] Passo 13: cria campanha/inspeção/execução histórica de 730 dias e instrumento.
+[OK] Passo 14: registra 10 mm e fotos; o cálculo nasce pendente antes da validação.
+[OK] Passo 15: valida os 10 mm e aprova sua utilização como referência inicial.
+[OK] Passo 16: cria uma segunda campanha/inspeção/execução, 365 dias antes da atual.
+[OK] Passo 17: registra 9,50 mm na mesma posição, mas em outra execução.
+[OK] Passo 18: valida 9,50 mm; CT/LT usam o mesmo par e projetam 1.095 dias.
+[OK] Passo 19: cria terceira campanha/inspeção/execução na data atual.
+[OK] Passo 20: registra 9 mm; não recebe resultado liberado antes de ser validada.
+[OK] Passo 21: valida a leitura atual pelo Admin, acionando o recálculo automaticamente.
+[OK] Passo de versão: trocar procedimento recalcula, preservando snapshot anterior.
+ok
+test_admin_has_selectable_field (tests.test_procedimento_selecionavel.ProcedureSelectionTests.test_admin_has_selectable_field) ... ok
+test_changing_procedure_identifies_affected_series (tests.test_procedimento_selecionavel.ProcedureSelectionTests.test_changing_procedure_identifies_affected_series) ... ok
+test_changing_selection_keeps_previous_calculation (tests.test_procedimento_selecionavel.ProcedureSelectionTests.test_changing_selection_keeps_previous_calculation) ... ok
+test_cross_company_procedure_rejected (tests.test_procedimento_selecionavel.ProcedureSelectionTests.test_cross_company_procedure_rejected) ... ok
+test_existing_series_can_remain_pending (tests.test_procedimento_selecionavel.ProcedureSelectionTests.test_existing_series_can_remain_pending) ... ok
+test_explicit_override_cannot_contradict_selected_procedure (tests.test_procedimento_selecionavel.ProcedureSelectionTests.test_explicit_override_cannot_contradict_selected_procedure) ... ok
+test_legacy_settings_no_longer_choose_procedure (tests.test_procedimento_selecionavel.ProcedureSelectionTests.test_legacy_settings_no_longer_choose_procedure) ... ok
+test_procedure_can_be_selected_and_saved_in_admin (tests.test_procedimento_selecionavel.ProcedureSelectionTests.test_procedure_can_be_selected_and_saved_in_admin) ... ok
+test_selected_procedure_is_persisted (tests.test_procedimento_selecionavel.ProcedureSelectionTests.test_selected_procedure_is_persisted) ... ok
+test_selection_respects_company_in_existing_series_dropdown (tests.test_procedimento_selecionavel.ProcedureSelectionTests.test_selection_respects_company_in_existing_series_dropdown) ... ok
+test_admin_hook_automatically_records_pending_calculation (tests.test_servicos_espessura.ThicknessServiceTests.test_admin_hook_automatically_records_pending_calculation) ... ok
+test_approved_correction_becomes_selection_and_preserves_original (tests.test_servicos_espessura.ThicknessServiceTests.test_approved_correction_becomes_selection_and_preserves_original) ... ok
+test_approved_successor_does_not_change_issued_input (tests.test_servicos_espessura.ThicknessServiceTests.test_approved_successor_does_not_change_issued_input) ... ok
+test_baseline_not_approved_no_long_rate (tests.test_servicos_espessura.ThicknessServiceTests.test_baseline_not_approved_no_long_rate) ... ok
+test_calculation_does_not_create_rti_or_technical_conclusion (tests.test_servicos_espessura.ThicknessServiceTests.test_calculation_does_not_create_rti_or_technical_conclusion) ... ok
+test_changed_method_blocks_rates_until_review (tests.test_servicos_espessura.ThicknessServiceTests.test_changed_method_blocks_rates_until_review) ... ok
+test_competing_corrections_remain_pending (tests.test_servicos_espessura.ThicknessServiceTests.test_competing_corrections_remain_pending) ... ok
+test_consolidated_never_dilutes_critical_value (tests.test_servicos_espessura.ThicknessServiceTests.test_consolidated_never_dilutes_critical_value) ... ok
+test_correction_invalidating_baseline_does_not_reuse_old_baseline (tests.test_servicos_espessura.ThicknessServiceTests.test_correction_invalidating_baseline_does_not_reuse_old_baseline) ... ok
+test_coverage_not_assumed_from_existing_data (tests.test_servicos_espessura.ThicknessServiceTests.test_coverage_not_assumed_from_existing_data) ... ok
+test_cross_company_procedure_is_rejected (tests.test_servicos_espessura.ThicknessServiceTests.test_cross_company_procedure_is_rejected) ... ok
+test_documented_physical_break_not_healed_by_later_comparable_event (tests.test_servicos_espessura.ThicknessServiceTests.test_documented_physical_break_not_healed_by_later_comparable_event) ... ok
+test_formal_invalidation_recalculates_history_without_old_approval (tests.test_servicos_espessura.ThicknessServiceTests.test_formal_invalidation_recalculates_history_without_old_approval) ... ok
+test_formally_invalidated_competing_branch_does_not_resurrect_original (tests.test_servicos_espessura.ThicknessServiceTests.test_formally_invalidated_competing_branch_does_not_resurrect_original) ... ok
+test_invalid_lower_reading_does_not_replace_valid_minimum (tests.test_servicos_espessura.ThicknessServiceTests.test_invalid_lower_reading_does_not_replace_valid_minimum) ... ok
+test_issued_report_snapshot_not_modified (tests.test_servicos_espessura.ThicknessServiceTests.test_issued_report_snapshot_not_modified) ... ok
+test_minimum_valid_reading_selected (tests.test_servicos_espessura.ThicknessServiceTests.test_minimum_valid_reading_selected) ... ok
+test_missing_requirement_keeps_pending_dimension (tests.test_servicos_espessura.ThicknessServiceTests.test_missing_requirement_keeps_pending_dimension) ... ok
+test_negative_rate_preserved_in_database (tests.test_servicos_espessura.ThicknessServiceTests.test_negative_rate_preserved_in_database) ... ok
+test_new_campaign_does_not_rewrite_older_calculations (tests.test_servicos_espessura.ThicknessServiceTests.test_new_campaign_does_not_rewrite_older_calculations) ... ok
+test_new_series_has_no_previous_series_rate (tests.test_servicos_espessura.ThicknessServiceTests.test_new_series_has_no_previous_series_rate) ... ok
+test_oldest_approved_baseline_not_first_imported_row (tests.test_servicos_espessura.ThicknessServiceTests.test_oldest_approved_baseline_not_first_imported_row) ... ok
+test_overlapping_requirements_are_pending (tests.test_servicos_espessura.ThicknessServiceTests.test_overlapping_requirements_are_pending) ... ok
+test_pending_correction_does_not_silently_replace_original (tests.test_servicos_espessura.ThicknessServiceTests.test_pending_correction_does_not_silently_replace_original) ... ok
+test_pending_reading_never_computes_margin (tests.test_servicos_espessura.ThicknessServiceTests.test_pending_reading_never_computes_margin) ... ok
+test_position_requirement_has_priority (tests.test_servicos_espessura.ThicknessServiceTests.test_position_requirement_has_priority) ... ok
+test_reference_case_persisted_730_days (tests.test_servicos_espessura.ThicknessServiceTests.test_reference_case_persisted_730_days) ... ok
+test_register_reading_is_pending_until_review (tests.test_servicos_espessura.ThicknessServiceTests.test_register_reading_is_pending_until_review) ... ok
+test_repeat_is_idempotent (tests.test_servicos_espessura.ThicknessServiceTests.test_repeat_is_idempotent) ... ok
+test_resolution_change_blocks_rates (tests.test_servicos_espessura.ThicknessServiceTests.test_resolution_change_blocks_rates) ... ok
+test_same_date_executions_do_not_form_pair (tests.test_servicos_espessura.ThicknessServiceTests.test_same_date_executions_do_not_form_pair) ... ok
+test_specific_requirement_cannot_lower_applicable_limit (tests.test_servicos_espessura.ThicknessServiceTests.test_specific_requirement_cannot_lower_applicable_limit) ... ok
+test_staff_actor_cannot_write_services_yet (tests.test_servicos_espessura.ThicknessServiceTests.test_staff_actor_cannot_write_services_yet) ... ok
+test_unissued_approved_document_returns_to_review (tests.test_servicos_espessura.ThicknessServiceTests.test_unissued_approved_document_returns_to_review) ... ok
+test_unreviewed_lower_reading_keeps_group_pending (tests.test_servicos_espessura.ThicknessServiceTests.test_unreviewed_lower_reading_keeps_group_pending) ... ok
+test_zero_rate_persisted_without_life (tests.test_servicos_espessura.ThicknessServiceTests.test_zero_rate_persisted_without_life) ... ok
+test_baseline_requires_comparability (tests.test_thickness_models.ThicknessModelTests.test_baseline_requires_comparability) ... ok
+test_calculation_is_immutable (tests.test_thickness_models.ThicknessModelTests.test_calculation_is_immutable) ... ok
+test_calculation_rejects_unreviewed_outputs (tests.test_thickness_models.ThicknessModelTests.test_calculation_rejects_unreviewed_outputs) ... ok
+test_correction_needs_reason_evidence_actor_date (tests.test_thickness_models.ThicknessModelTests.test_correction_needs_reason_evidence_actor_date) ... ok
+test_correction_needs_technical_approval_for_calculation (tests.test_thickness_models.ThicknessModelTests.test_correction_needs_technical_approval_for_calculation) ... ok
+test_expired_requirement_rejected (tests.test_thickness_models.ThicknessModelTests.test_expired_requirement_rejected) ... ok
+test_formal_correction_preserves_original (tests.test_thickness_models.ThicknessModelTests.test_formal_correction_preserves_original) ... ok
+test_imported_history_requires_documented_origin (tests.test_thickness_models.ThicknessModelTests.test_imported_history_requires_documented_origin) ... ok
+test_legacy_reading_can_remain_unassigned_but_not_validated (tests.test_thickness_models.ThicknessModelTests.test_legacy_reading_can_remain_unassigned_but_not_validated) ... ok
+test_negative_rate_can_be_preserved (tests.test_thickness_models.ThicknessModelTests.test_negative_rate_can_be_preserved) ... ok
+test_no_future_life_at_limit (tests.test_thickness_models.ThicknessModelTests.test_no_future_life_at_limit) ... ok
+test_nominal_needs_source_and_unit (tests.test_thickness_models.ThicknessModelTests.test_nominal_needs_source_and_unit) ... ok
+test_nr13_conclusion_requires_plh (tests.test_thickness_models.ThicknessModelTests.test_nr13_conclusion_requires_plh) ... ok
+test_pending_calculation_has_null_results (tests.test_thickness_models.ThicknessModelTests.test_pending_calculation_has_null_results) ... ok
+test_pending_is_not_validation (tests.test_thickness_models.ThicknessModelTests.test_pending_is_not_validation) ... ok
+test_pending_result_cannot_receive_green (tests.test_thickness_models.ThicknessModelTests.test_pending_result_cannot_receive_green) ... ok
+test_raw_reading_cannot_be_deleted (tests.test_thickness_models.ThicknessModelTests.test_raw_reading_cannot_be_deleted) ... ok
+test_raw_reading_cannot_be_overwritten (tests.test_thickness_models.ThicknessModelTests.test_raw_reading_cannot_be_overwritten) ... ok
+test_reading_cannot_predate_series (tests.test_thickness_models.ThicknessModelTests.test_reading_cannot_predate_series) ... ok
+test_renaming_display_does_not_change_point_identity (tests.test_thickness_models.ThicknessModelTests.test_renaming_display_does_not_change_point_identity) ... ok
+test_requirement_requires_validity_for_approval (tests.test_thickness_models.ThicknessModelTests.test_requirement_requires_validity_for_approval) ... ok
+test_requirement_validity_is_frozen (tests.test_thickness_models.ThicknessModelTests.test_requirement_validity_is_frozen) ... ok
+test_review_is_append_only (tests.test_thickness_models.ThicknessModelTests.test_review_is_append_only) ... ok
+test_same_day_readings_do_not_form_rate (tests.test_thickness_models.ThicknessModelTests.test_same_day_readings_do_not_form_rate) ... ok
+test_series_cannot_use_other_position (tests.test_thickness_models.ThicknessModelTests.test_series_cannot_use_other_position) ... ok
+test_test_procedure_does_not_imply_homologation (tests.test_thickness_models.ThicknessModelTests.test_test_procedure_does_not_imply_homologation) ... ok
+test_approved_requirement_is_frozen (tests.tests_models.ModelIntegrityTests.test_approved_requirement_is_frozen) ... ok
+test_asset_change_in_inspection_rejected (tests.tests_models.ModelIntegrityTests.test_asset_change_in_inspection_rejected) ... ok
+test_asset_with_history_is_protected_from_delete (tests.tests_models.ModelIntegrityTests.test_asset_with_history_is_protected_from_delete) ... ok
+test_catastrophic_score_five_preserves_unknown_deadline (tests.tests_models.ModelIntegrityTests.test_catastrophic_score_five_preserves_unknown_deadline) ... ok
+test_contract_rejects_end_before_start (tests.tests_models.ModelIntegrityTests.test_contract_rejects_end_before_start) ... ok
+test_cross_company_relation_rejected (tests.tests_models.ModelIntegrityTests.test_cross_company_relation_rejected) ... ok
+test_duplicate_operation_receipt_rejected (tests.tests_models.ModelIntegrityTests.test_duplicate_operation_receipt_rejected) ... ok
+test_duplicate_tag_ignores_case (tests.tests_models.ModelIntegrityTests.test_duplicate_tag_ignores_case) ... ok
+test_finding_photo_saved (tests.tests_models.ModelIntegrityTests.test_finding_photo_saved) ... ok
+test_foreign_item_photo_rejected (tests.tests_models.ModelIntegrityTests.test_foreign_item_photo_rejected) ... ok
+test_issued_snapshot_is_frozen (tests.tests_models.ModelIntegrityTests.test_issued_snapshot_is_frozen) ... ok
+test_negative_reading_blocked_by_database (tests.tests_models.ModelIntegrityTests.test_negative_reading_blocked_by_database) ... ok
+test_periodic_inspection_keeps_asset_history (tests.tests_models.ModelIntegrityTests.test_periodic_inspection_keeps_asset_history) ... ok
+test_point_revision_preserves_history (tests.tests_models.ModelIntegrityTests.test_point_revision_preserves_history) ... ok
+test_position_angle_360_rejected (tests.tests_models.ModelIntegrityTests.test_position_angle_360_rejected) ... ok
+test_positive_reading_saved (tests.tests_models.ModelIntegrityTests.test_positive_reading_saved) ... ok
+test_reading_rejects_another_point_revision (tests.tests_models.ModelIntegrityTests.test_reading_rejects_another_point_revision) ... ok
+test_recommendation_condition_mismatch_rejected (tests.tests_models.ModelIntegrityTests.test_recommendation_condition_mismatch_rejected) ... ok
+test_requirement_rejects_another_asset (tests.tests_models.ModelIntegrityTests.test_requirement_rejects_another_asset) ... ok
+test_risk_out_of_range_rejected (tests.tests_models.ModelIntegrityTests.test_risk_out_of_range_rejected) ... ok
+test_rti_cannot_close_without_evidence (tests.tests_models.ModelIntegrityTests.test_rti_cannot_close_without_evidence) ... ok
+test_rti_is_unique_per_concrete_recommendation (tests.tests_models.ModelIntegrityTests.test_rti_is_unique_per_concrete_recommendation) ... ok
+test_same_tag_allowed_in_another_organization (tests.tests_models.ModelIntegrityTests.test_same_tag_allowed_in_another_organization) ... ok
+test_two_executions_belong_to_same_inspection (tests.tests_models.ModelIntegrityTests.test_two_executions_belong_to_same_inspection) ... ok
+test_verified_catalog_item_cannot_be_changed (tests.tests_models.ModelIntegrityTests.test_verified_catalog_item_cannot_be_changed) ... ok
+test_zero_reading_rejected (tests.tests_models.ModelIntegrityTests.test_zero_reading_rejected) ... ok
+test_actual_leap_interval_used (tests.test_calculos_espessura.ThicknessMathTests.test_actual_leap_interval_used) ... ok
+test_baseline_cannot_follow_previous (tests.test_calculos_espessura.ThicknessMathTests.test_baseline_cannot_follow_previous) ... ok
+test_below_required_is_critical (tests.test_calculos_espessura.ThicknessMathTests.test_below_required_is_critical) ... ok
+test_datetime_not_silently_converted_to_date (tests.test_calculos_espessura.ThicknessMathTests.test_datetime_not_silently_converted_to_date) ... ok
+test_engineer_example_730_days (tests.test_calculos_espessura.ThicknessMathTests.test_engineer_example_730_days) ... ok
+test_equal_rates_with_different_pairs_not_same_pair (tests.test_calculos_espessura.ThicknessMathTests.test_equal_rates_with_different_pairs_not_same_pair) ... ok
+test_float_input_rejected (tests.test_calculos_espessura.ThicknessMathTests.test_float_input_rejected) ... ok
+test_floor_life_without_rate_rounding (tests.test_calculos_espessura.ThicknessMathTests.test_floor_life_without_rate_rounding) ... ok
+test_future_reference_rejected (tests.test_calculos_espessura.ThicknessMathTests.test_future_reference_rejected) ... ok
+test_inch_conversion_exact (tests.test_calculos_espessura.ThicknessMathTests.test_inch_conversion_exact) ... ok
+test_limit_has_no_future_life (tests.test_calculos_espessura.ThicknessMathTests.test_limit_has_no_future_life) ... ok
+test_most_conservative_positive_rate (tests.test_calculos_espessura.ThicknessMathTests.test_most_conservative_positive_rate) ... ok
+test_negative_loss_preserved (tests.test_calculos_espessura.ThicknessMathTests.test_negative_loss_preserved) ... ok
+test_negative_rate_preserved (tests.test_calculos_espessura.ThicknessMathTests.test_negative_rate_preserved) ... ok
+test_no_history_returns_null_not_zero (tests.test_calculos_espessura.ThicknessMathTests.test_no_history_returns_null_not_zero) ... ok
+test_no_requirement_keeps_rates_but_not_life (tests.test_calculos_espessura.ThicknessMathTests.test_no_requirement_keeps_rates_but_not_life) ... ok
+test_nonfinite_rejected (tests.test_calculos_espessura.ThicknessMathTests.test_nonfinite_rejected) ... ok
+test_same_day_is_rejected (tests.test_calculos_espessura.ThicknessMathTests.test_same_day_is_rejected) ... ok
+test_same_pair_is_explicit (tests.test_calculos_espessura.ThicknessMathTests.test_same_pair_is_explicit) ... ok
+test_small_negative_rate_display (tests.test_calculos_espessura.ThicknessMathTests.test_small_negative_rate_display) ... ok
+test_small_positive_rate_display (tests.test_calculos_espessura.ThicknessMathTests.test_small_positive_rate_display) ... ok
+test_unknown_unit_rejected (tests.test_calculos_espessura.ThicknessMathTests.test_unknown_unit_rejected) ... ok
+test_unrounded_dimension_controls_classification (tests.test_calculos_espessura.ThicknessMathTests.test_unrounded_dimension_controls_classification) ... ok
+test_zero_and_negative_rejected (tests.test_calculos_espessura.ThicknessMathTests.test_zero_and_negative_rejected) ... ok
+test_zero_rate_not_infinite (tests.test_calculos_espessura.ThicknessMathTests.test_zero_rate_not_infinite) ... ok
+test_propriedades_e_formulas (tests.test_propriedades_calculos.PropriedadesCalculosTests.test_propriedades_e_formulas)
+Executa a validação matemática gerada sem depender de dados de um cliente. ... [OK] Passo 01: 1.000 conjuntos, incluindo perda/ganho, contra aritmética Decimal independente.
+[OK] Passo 02: 1.000 escalas positivas preservam perda percentual e vida, escalando saldo/taxas.
+[OK] Passo 03: dobrar dias reduz taxas à metade e duplica a vida exata antes do piso.
+[OK] Passo 04: taxa maior reduz vida; saldo maior aumenta vida, admitindo empate pelo piso.
+[OK] Passo 05: 1.000 conjuntos equivalentes em polegadas e milímetros produzem resultados iguais.
+[OK] Passo 06: 1.000 espessuras sem histórico/requisito, estáveis, no limite e abaixo.
+[OK] Passo 07: taxa negativa não é invertida; triagem usa só positiva e exige revisão.
+[OK] Passo 08: rejeita valores não finitos/positivos, float, unidade e datas inválidas.
+[OK] 7000 cenários gerados; semente=27112026
+ok
+
+----------------------------------------------------------------------
+Ran 193 tests in 254.003s
+
+OK
+Destroying test database for alias 'default' ('test_pires_dev')...
+

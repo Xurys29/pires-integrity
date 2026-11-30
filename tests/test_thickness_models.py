@@ -5,6 +5,7 @@ from django.core.exceptions import ValidationError
 from django.test import TestCase
 from django.utils import timezone
 from sistema_pires import models as m
+from .me_evidence_fixtures import attach_required_photos
 
 
 class ThicknessModelTests(TestCase):
@@ -37,7 +38,9 @@ class ThicknessModelTests(TestCase):
     def reading(self, **overrides):
         data = dict(company=self.company, execution=self.execution, position=self.position, point_revision=self.point_revision, series=self.series, value=Decimal('9'), unit='mm', measured_at=self.now, measured_by=self.prof, sequence=1)
         data.update(overrides)
-        return m.ThicknessReading.objects.create(**data)
+        reading = m.ThicknessReading.objects.create(**data)
+        attach_required_photos(reading, self.file)
+        return reading
 
     def review(self, reading, **overrides):
         data=dict(company=self.company, reading=reading, sequence=1, decision='valid', representative=True, comparable=True, reviewer=self.prof, reviewed_at=self.now, reason='Conferido')
