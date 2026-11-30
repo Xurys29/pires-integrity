@@ -1,0 +1,1172 @@
+{
+  "versao_importador": "cadastrar-lote-me/1.0",
+  "lote": "LOTE-ME-SINT-2026-11-30-30112026",
+  "sha256_entrada": "6db63822a241a1fa92cf5fdcdcf36ce81a0b4ced21bb67acb4cbdc67deabf3c6",
+  "criado_em": "2026-11-30T22:31:34.231551+00:00",
+  "actor_id": "1",
+  "company_id": "0afc9668-a72b-5aa4-986c-5065b9a4d6b7",
+  "company_name": "[SINTETICO ME] LOTE-ME-SINT-2026-11-30-30112026",
+  "company_admin": "/admin/sistema_pires/company/0afc9668-a72b-5aa4-986c-5065b9a4d6b7/change/",
+  "ficticio": true,
+  "aceite_engenharia": "PENDENTE",
+  "resultados": [
+    {
+      "cenario_id": "ME-SINT-01",
+      "cenario": "Normal com taxas distintas",
+      "estado": "principal",
+      "esperado": {
+        "leitura_utilizada": "ME-SINT-01-atual",
+        "anterior": "ME-SINT-01-anterior",
+        "inicial": "ME-SINT-01-inicial",
+        "motivo_selecao": "Menor leitura válida, representativa e comparável da execução; correção formal substitui apenas para a simulação do estado correspondente",
+        "exact": {
+          "margin_mm": {
+            "numerador": "229",
+            "denominador": "100"
+          },
+          "loss_percent": {
+            "numerador": "21400",
+            "denominador": "1243"
+          },
+          "short_rate_mm_year": {
+            "numerador": "1606",
+            "denominador": "515"
+          },
+          "long_rate_mm_year": {
+            "numerador": "7811",
+            "denominador": "7000"
+          },
+          "triage_rate_mm_year": {
+            "numerador": "1606",
+            "denominador": "515"
+          }
+        },
+        "consulta": {
+          "margin_mm": "2.290000000000",
+          "loss_percent": "17.216411906677",
+          "short_rate_mm_year": "3.118446601942",
+          "long_rate_mm_year": "1.115857142857",
+          "triage_rate_mm_year": "3.118446601942"
+        },
+        "life_triage_days": 268,
+        "dimensional": "above",
+        "trend": "loss",
+        "resultado_sistema": null,
+        "divergencia_sistema": null,
+        "status": "PENDENTE_EXECUCAO_NA_PLATAFORMA"
+      },
+      "sistema": {
+        "margin_mm": "2.29",
+        "loss_percent": "17.2164119066773934030571198712791633145615446500402252614642",
+        "short_rate_mm_year": "3.11844660194174757281553398058252427184466019417475728155340",
+        "long_rate_mm_year": "1.11585714285714285714285714285714285714285714285714285714286",
+        "triage_rate_mm_year": "3.11844660194174757281553398058252427184466019417475728155340",
+        "life_triage_days": 268,
+        "dimensional": "above",
+        "trend": "loss"
+      },
+      "leitura_utilizada": "ME-SINT-01-atual",
+      "leitura_uuid": "39e49f55-60c9-4703-9b2c-6ef39bbe53fb",
+      "calculo_uuid": "205f98b3-6b09-459f-88f0-bc7e001326ee",
+      "serie_uuid": "dd35dc66-7045-4bbe-8a24-4cfcf6c09388",
+      "ativo_uuid": "65110dc6-7152-44a1-b4f4-1bffa6965974",
+      "leituras_uuid": {
+        "ME-SINT-01-inicial": "572ed2e1-cb14-4bab-a346-42fc65712328",
+        "ME-SINT-01-anterior": "f6d7e0b7-b750-45c2-bd25-af51b99d1760",
+        "ME-SINT-01-atual": "39e49f55-60c9-4703-9b2c-6ef39bbe53fb"
+      },
+      "snapshot_sistema": {
+        "exact": {
+          "margin_mm": {
+            "numerator": "229",
+            "denominator": "100"
+          },
+          "current_mm": {
+            "numerator": "1029",
+            "denominator": "100"
+          },
+          "required_mm": {
+            "numerator": "8",
+            "denominator": "1"
+          },
+          "loss_percent": {
+            "numerator": "21400",
+            "denominator": "1243"
+          },
+          "long_rate_mm_year": {
+            "numerator": "7811",
+            "denominator": "7000"
+          },
+          "short_rate_mm_year": {
+            "numerator": "1606",
+            "denominator": "515"
+          },
+          "triage_rate_mm_year": {
+            "numerator": "1606",
+            "denominator": "515"
+          }
+        },
+        "notes": [],
+        "trend": "loss",
+        "display": {
+          "margin_mm": "2,29",
+          "current_mm": "10,29",
+          "required_mm": "8,00",
+          "loss_percent": "17,22",
+          "life_long_days": "749 dias",
+          "life_short_days": "268 dias",
+          "life_triage_days": "268 dias",
+          "long_rate_mm_year": "1,116",
+          "short_rate_mm_year": "3,118",
+          "triage_rate_mm_year": "3,118"
+        },
+        "warnings": [
+          {
+            "code": "PROCEDURE_TEST",
+            "message": "Motor em modo de teste; procedimento não homologado para emissão operacional."
+          }
+        ],
+        "margin_mm": "2.29",
+        "same_pair": false,
+        "current_mm": "10.29",
+        "dimensional": "above",
+        "required_mm": "8",
+        "loss_percent": "17.2164119066773934030571198712791633145615446500402252614642",
+        "days_per_year": 365,
+        "triage_reason": "Maior taxa positiva comparável, apenas para triagem; adoção depende do responsável técnico.",
+        "engine_version": "pires-thickness/1.0.0-test",
+        "life_long_days": 749,
+        "triage_sources": [
+          "short"
+        ],
+        "life_short_days": 268,
+        "life_triage_days": 268,
+        "long_rate_mm_year": "1.11585714285714285714285714285714285714285714285714285714286",
+        "long_interval_days": 700,
+        "reference_for_loss": "572ed2e1-cb14-4bab-a346-42fc65712328",
+        "short_rate_mm_year": "3.11844660194174757281553398058252427184466019417475728155340",
+        "short_interval_days": 103,
+        "triage_rate_mm_year": "3.11844660194174757281553398058252427184466019417475728155340",
+        "adopted_rate_mm_year": null
+      },
+      "divergencias": [],
+      "status": "COINCIDE_NA_EXECUCAO_SINTETICA",
+      "aceite_engenharia": "PENDENTE",
+      "admin_calculo": "/admin/sistema_pires/thicknesscalculation/205f98b3-6b09-459f-88f0-bc7e001326ee/change/",
+      "admin_ativo": "/admin/sistema_pires/asset/65110dc6-7152-44a1-b4f4-1bffa6965974/change/",
+      "nova_revisao_tecnica_pendente": false
+    },
+    {
+      "cenario_id": "ME-SINT-02",
+      "cenario": "Sem histórico suficiente",
+      "estado": "principal",
+      "esperado": {
+        "leitura_utilizada": "ME-SINT-02-atual",
+        "anterior": null,
+        "inicial": null,
+        "motivo_selecao": "Menor leitura válida, representativa e comparável da execução; correção formal substitui apenas para a simulação do estado correspondente",
+        "exact": {
+          "margin_mm": {
+            "numerador": "6",
+            "denominador": "5"
+          },
+          "loss_percent": null,
+          "short_rate_mm_year": null,
+          "long_rate_mm_year": null,
+          "triage_rate_mm_year": null
+        },
+        "consulta": {
+          "margin_mm": "1.200000000000",
+          "loss_percent": "",
+          "short_rate_mm_year": "",
+          "long_rate_mm_year": "",
+          "triage_rate_mm_year": ""
+        },
+        "life_triage_days": null,
+        "dimensional": "above",
+        "trend": "insufficient",
+        "resultado_sistema": null,
+        "divergencia_sistema": null,
+        "status": "PENDENTE_EXECUCAO_NA_PLATAFORMA"
+      },
+      "sistema": {
+        "margin_mm": "1.2",
+        "loss_percent": null,
+        "short_rate_mm_year": null,
+        "long_rate_mm_year": null,
+        "triage_rate_mm_year": null,
+        "life_triage_days": null,
+        "dimensional": "above",
+        "trend": "insufficient"
+      },
+      "leitura_utilizada": "ME-SINT-02-atual",
+      "leitura_uuid": "01e0eeee-e4af-4e00-a036-4a82725ea1b4",
+      "calculo_uuid": "d088ef30-45a0-475f-b6ae-20eeac6528d1",
+      "serie_uuid": "81dc353e-203d-47bc-8b66-92410240ae22",
+      "ativo_uuid": "52f1759b-57fe-44ce-9f9d-47203c992138",
+      "leituras_uuid": {
+        "ME-SINT-02-atual": "01e0eeee-e4af-4e00-a036-4a82725ea1b4"
+      },
+      "snapshot_sistema": {
+        "exact": {
+          "margin_mm": {
+            "numerator": "6",
+            "denominator": "5"
+          },
+          "current_mm": {
+            "numerator": "46",
+            "denominator": "5"
+          },
+          "required_mm": {
+            "numerator": "8",
+            "denominator": "1"
+          },
+          "loss_percent": null,
+          "long_rate_mm_year": null,
+          "short_rate_mm_year": null,
+          "triage_rate_mm_year": null
+        },
+        "notes": [],
+        "trend": "insufficient",
+        "display": {
+          "margin_mm": "1,20",
+          "current_mm": "9,20",
+          "required_mm": "8,00",
+          "loss_percent": "—",
+          "life_long_days": "—",
+          "life_short_days": "—",
+          "life_triage_days": "—",
+          "long_rate_mm_year": "—",
+          "short_rate_mm_year": "—",
+          "triage_rate_mm_year": "—"
+        },
+        "warnings": [
+          {
+            "code": "PROCEDURE_TEST",
+            "message": "Motor em modo de teste; procedimento não homologado para emissão operacional."
+          },
+          {
+            "code": "SHORT_HISTORY_INSUFFICIENT",
+            "message": "Histórico insuficiente para taxa curta."
+          },
+          {
+            "code": "LONG_HISTORY_INSUFFICIENT",
+            "message": "Referência inicial aprovada não disponível."
+          }
+        ],
+        "margin_mm": "1.2",
+        "same_pair": false,
+        "current_mm": "9.2",
+        "dimensional": "above",
+        "required_mm": "8",
+        "loss_percent": null,
+        "days_per_year": 365,
+        "triage_reason": "",
+        "engine_version": "pires-thickness/1.0.0-test",
+        "life_long_days": null,
+        "triage_sources": [],
+        "life_short_days": null,
+        "life_triage_days": null,
+        "long_rate_mm_year": null,
+        "long_interval_days": null,
+        "reference_for_loss": null,
+        "short_rate_mm_year": null,
+        "short_interval_days": null,
+        "triage_rate_mm_year": null,
+        "adopted_rate_mm_year": null
+      },
+      "divergencias": [],
+      "status": "COINCIDE_NA_EXECUCAO_SINTETICA",
+      "aceite_engenharia": "PENDENTE",
+      "admin_calculo": "/admin/sistema_pires/thicknesscalculation/d088ef30-45a0-475f-b6ae-20eeac6528d1/change/",
+      "admin_ativo": "/admin/sistema_pires/asset/52f1759b-57fe-44ce-9f9d-47203c992138/change/",
+      "nova_revisao_tecnica_pendente": false
+    },
+    {
+      "cenario_id": "ME-SINT-03",
+      "cenario": "Leituras repetidas válidas e uma invalidada",
+      "estado": "principal",
+      "esperado": {
+        "leitura_utilizada": "ME-SINT-03-atual_2",
+        "anterior": "ME-SINT-03-anterior",
+        "inicial": "ME-SINT-03-inicial",
+        "motivo_selecao": "Menor leitura válida, representativa e comparável da execução; correção formal substitui apenas para a simulação do estado correspondente",
+        "exact": {
+          "margin_mm": {
+            "numerador": "17",
+            "denominador": "10"
+          },
+          "loss_percent": {
+            "numerador": "500",
+            "denominador": "61"
+          },
+          "short_rate_mm_year": {
+            "numerador": "219",
+            "denominador": "260"
+          },
+          "long_rate_mm_year": {
+            "numerador": "73",
+            "denominador": "180"
+          },
+          "triage_rate_mm_year": {
+            "numerador": "219",
+            "denominador": "260"
+          }
+        },
+        "consulta": {
+          "margin_mm": "1.700000000000",
+          "loss_percent": "8.196721311475",
+          "short_rate_mm_year": "0.842307692308",
+          "long_rate_mm_year": "0.405555555556",
+          "triage_rate_mm_year": "0.842307692308"
+        },
+        "life_triage_days": 736,
+        "dimensional": "above",
+        "trend": "loss",
+        "resultado_sistema": null,
+        "divergencia_sistema": null,
+        "status": "PENDENTE_EXECUCAO_NA_PLATAFORMA"
+      },
+      "sistema": {
+        "margin_mm": "1.7",
+        "loss_percent": "8.19672131147540983606557377049180327868852459016393442622951",
+        "short_rate_mm_year": "0.842307692307692307692307692307692307692307692307692307692308",
+        "long_rate_mm_year": "0.405555555555555555555555555555555555555555555555555555555556",
+        "triage_rate_mm_year": "0.842307692307692307692307692307692307692307692307692307692308",
+        "life_triage_days": 736,
+        "dimensional": "above",
+        "trend": "loss"
+      },
+      "leitura_utilizada": "ME-SINT-03-atual_2",
+      "leitura_uuid": "795cec19-360d-42dd-94e7-9b1126b81553",
+      "calculo_uuid": "485cb9b5-4f0f-44c6-aad8-b2957f170ecc",
+      "serie_uuid": "20452184-f5eb-4778-a088-4920e8c82c65",
+      "ativo_uuid": "4effe803-1d50-41e6-9ffc-20c36814bea5",
+      "leituras_uuid": {
+        "ME-SINT-03-inicial": "664eaa2d-d4a5-4aaa-b8dd-cf76592430b6",
+        "ME-SINT-03-anterior": "6a8fb222-923b-4ea8-bf1d-ee4e0007059a",
+        "ME-SINT-03-atual_1": "7cd8a39f-0515-4f9e-83cc-110bb87e68d6",
+        "ME-SINT-03-atual_2": "795cec19-360d-42dd-94e7-9b1126b81553",
+        "ME-SINT-03-atual_3": "b47ba7ca-2319-4c9a-a7b0-46972a9246ee",
+        "ME-SINT-03-atual_4": "4d22d914-abf8-4936-861b-373a9a37a7eb"
+      },
+      "snapshot_sistema": {
+        "exact": {
+          "margin_mm": {
+            "numerator": "17",
+            "denominator": "10"
+          },
+          "current_mm": {
+            "numerator": "56",
+            "denominator": "5"
+          },
+          "required_mm": {
+            "numerator": "19",
+            "denominator": "2"
+          },
+          "loss_percent": {
+            "numerator": "500",
+            "denominator": "61"
+          },
+          "long_rate_mm_year": {
+            "numerator": "73",
+            "denominator": "180"
+          },
+          "short_rate_mm_year": {
+            "numerator": "219",
+            "denominator": "260"
+          },
+          "triage_rate_mm_year": {
+            "numerator": "219",
+            "denominator": "260"
+          }
+        },
+        "notes": [],
+        "trend": "loss",
+        "display": {
+          "margin_mm": "1,70",
+          "current_mm": "11,20",
+          "required_mm": "9,50",
+          "loss_percent": "8,20",
+          "life_long_days": "1530 dias",
+          "life_short_days": "736 dias",
+          "life_triage_days": "736 dias",
+          "long_rate_mm_year": "0,406",
+          "short_rate_mm_year": "0,842",
+          "triage_rate_mm_year": "0,842"
+        },
+        "warnings": [
+          {
+            "code": "PROCEDURE_TEST",
+            "message": "Motor em modo de teste; procedimento não homologado para emissão operacional."
+          }
+        ],
+        "margin_mm": "1.7",
+        "same_pair": false,
+        "current_mm": "11.2",
+        "dimensional": "above",
+        "required_mm": "9.5",
+        "loss_percent": "8.19672131147540983606557377049180327868852459016393442622951",
+        "days_per_year": 365,
+        "triage_reason": "Maior taxa positiva comparável, apenas para triagem; adoção depende do responsável técnico.",
+        "engine_version": "pires-thickness/1.0.0-test",
+        "life_long_days": 1530,
+        "triage_sources": [
+          "short"
+        ],
+        "life_short_days": 736,
+        "life_triage_days": 736,
+        "long_rate_mm_year": "0.405555555555555555555555555555555555555555555555555555555556",
+        "long_interval_days": 900,
+        "reference_for_loss": "664eaa2d-d4a5-4aaa-b8dd-cf76592430b6",
+        "short_rate_mm_year": "0.842307692307692307692307692307692307692307692307692307692308",
+        "short_interval_days": 260,
+        "triage_rate_mm_year": "0.842307692307692307692307692307692307692307692307692307692308",
+        "adopted_rate_mm_year": null
+      },
+      "divergencias": [],
+      "status": "COINCIDE_NA_EXECUCAO_SINTETICA",
+      "aceite_engenharia": "PENDENTE",
+      "admin_calculo": "/admin/sistema_pires/thicknesscalculation/485cb9b5-4f0f-44c6-aad8-b2957f170ecc/change/",
+      "admin_ativo": "/admin/sistema_pires/asset/4effe803-1d50-41e6-9ffc-20c36814bea5/change/",
+      "nova_revisao_tecnica_pendente": false
+    },
+    {
+      "cenario_id": "ME-SINT-04",
+      "cenario": "Atual maior que as referências",
+      "estado": "principal",
+      "esperado": {
+        "leitura_utilizada": "ME-SINT-04-atual",
+        "anterior": "ME-SINT-04-anterior",
+        "inicial": "ME-SINT-04-inicial",
+        "motivo_selecao": "Menor leitura válida, representativa e comparável da execução; correção formal substitui apenas para a simulação do estado correspondente",
+        "exact": {
+          "margin_mm": {
+            "numerador": "12",
+            "denominador": "5"
+          },
+          "loss_percent": {
+            "numerador": "-100",
+            "denominador": "51"
+          },
+          "short_rate_mm_year": {
+            "numerador": "-219",
+            "denominador": "434"
+          },
+          "long_rate_mm_year": {
+            "numerador": "-73",
+            "denominador": "810"
+          },
+          "triage_rate_mm_year": null
+        },
+        "consulta": {
+          "margin_mm": "2.400000000000",
+          "loss_percent": "-1.960784313725",
+          "short_rate_mm_year": "-0.504608294931",
+          "long_rate_mm_year": "-0.090123456790",
+          "triage_rate_mm_year": ""
+        },
+        "life_triage_days": null,
+        "dimensional": "above",
+        "trend": "review",
+        "resultado_sistema": null,
+        "divergencia_sistema": null,
+        "status": "PENDENTE_EXECUCAO_NA_PLATAFORMA"
+      },
+      "sistema": {
+        "margin_mm": "2.4",
+        "loss_percent": "-1.96078431372549019607843137254901960784313725490196078431373",
+        "short_rate_mm_year": "-0.504608294930875576036866359447004608294930875576036866359447",
+        "long_rate_mm_year": "-0.0901234567901234567901234567901234567901234567901234567901235",
+        "triage_rate_mm_year": null,
+        "life_triage_days": null,
+        "dimensional": "above",
+        "trend": "review"
+      },
+      "leitura_utilizada": "ME-SINT-04-atual",
+      "leitura_uuid": "896fc322-44e2-4432-93a5-4c010bd708cd",
+      "calculo_uuid": "cb6c1c27-7775-4e16-9d6e-f50d94d32226",
+      "serie_uuid": "21d87711-7a71-4f67-97bd-3572684af931",
+      "ativo_uuid": "4d9ab358-4f8d-4a32-8f7b-b0c033088b2c",
+      "leituras_uuid": {
+        "ME-SINT-04-inicial": "b2776913-fb45-4eeb-953e-506d4e030080",
+        "ME-SINT-04-anterior": "aeefe20b-3d95-4a9a-97c6-f4ab20c1e107",
+        "ME-SINT-04-atual": "896fc322-44e2-4432-93a5-4c010bd708cd"
+      },
+      "snapshot_sistema": {
+        "exact": {
+          "margin_mm": {
+            "numerator": "12",
+            "denominator": "5"
+          },
+          "current_mm": {
+            "numerator": "52",
+            "denominator": "5"
+          },
+          "required_mm": {
+            "numerator": "8",
+            "denominator": "1"
+          },
+          "loss_percent": {
+            "numerator": "-100",
+            "denominator": "51"
+          },
+          "long_rate_mm_year": {
+            "numerator": "-73",
+            "denominator": "810"
+          },
+          "short_rate_mm_year": {
+            "numerator": "-219",
+            "denominator": "434"
+          },
+          "triage_rate_mm_year": null
+        },
+        "notes": [],
+        "trend": "review",
+        "display": {
+          "margin_mm": "2,40",
+          "current_mm": "10,40",
+          "required_mm": "8,00",
+          "loss_percent": "-1,96",
+          "life_long_days": "—",
+          "life_short_days": "—",
+          "life_triage_days": "—",
+          "long_rate_mm_year": "-0,090",
+          "short_rate_mm_year": "-0,505",
+          "triage_rate_mm_year": "—"
+        },
+        "warnings": [
+          {
+            "code": "PROCEDURE_TEST",
+            "message": "Motor em modo de teste; procedimento não homologado para emissão operacional."
+          },
+          {
+            "code": "COMPARABILITY_REVIEW",
+            "message": "Leitura atual maior que uma referência; revisar comparabilidade. A variação negativa foi preservada."
+          }
+        ],
+        "margin_mm": "2.4",
+        "same_pair": false,
+        "current_mm": "10.4",
+        "dimensional": "above",
+        "required_mm": "8",
+        "loss_percent": "-1.96078431372549019607843137254901960784313725490196078431373",
+        "days_per_year": 365,
+        "triage_reason": "",
+        "engine_version": "pires-thickness/1.0.0-test",
+        "life_long_days": null,
+        "triage_sources": [],
+        "life_short_days": null,
+        "life_triage_days": null,
+        "long_rate_mm_year": "-0.0901234567901234567901234567901234567901234567901234567901235",
+        "long_interval_days": 810,
+        "reference_for_loss": "b2776913-fb45-4eeb-953e-506d4e030080",
+        "short_rate_mm_year": "-0.504608294930875576036866359447004608294930875576036866359447",
+        "short_interval_days": 217,
+        "triage_rate_mm_year": null,
+        "adopted_rate_mm_year": null
+      },
+      "divergencias": [],
+      "status": "COINCIDE_NA_EXECUCAO_SINTETICA",
+      "aceite_engenharia": "PENDENTE",
+      "admin_calculo": "/admin/sistema_pires/thicknesscalculation/cb6c1c27-7775-4e16-9d6e-f50d94d32226/change/",
+      "admin_ativo": "/admin/sistema_pires/asset/4d9ab358-4f8d-4a32-8f7b-b0c033088b2c/change/",
+      "nova_revisao_tecnica_pendente": false
+    },
+    {
+      "cenario_id": "ME-SINT-05",
+      "cenario": "Atual igual à requerida",
+      "estado": "principal",
+      "esperado": {
+        "leitura_utilizada": "ME-SINT-05-atual",
+        "anterior": "ME-SINT-05-anterior",
+        "inicial": "ME-SINT-05-inicial",
+        "motivo_selecao": "Menor leitura válida, representativa e comparável da execução; correção formal substitui apenas para a simulação do estado correspondente",
+        "exact": {
+          "margin_mm": {
+            "numerador": "0",
+            "denominador": "1"
+          },
+          "loss_percent": {
+            "numerador": "300",
+            "denominador": "23"
+          },
+          "short_rate_mm_year": {
+            "numerador": "73",
+            "denominador": "102"
+          },
+          "long_rate_mm_year": {
+            "numerador": "73",
+            "denominador": "102"
+          },
+          "triage_rate_mm_year": {
+            "numerador": "73",
+            "denominador": "102"
+          }
+        },
+        "consulta": {
+          "margin_mm": "0.000000000000",
+          "loss_percent": "13.043478260870",
+          "short_rate_mm_year": "0.715686274510",
+          "long_rate_mm_year": "0.715686274510",
+          "triage_rate_mm_year": "0.715686274510"
+        },
+        "life_triage_days": null,
+        "dimensional": "limit",
+        "trend": "loss",
+        "resultado_sistema": null,
+        "divergencia_sistema": null,
+        "status": "PENDENTE_EXECUCAO_NA_PLATAFORMA"
+      },
+      "sistema": {
+        "margin_mm": "0",
+        "loss_percent": "13.0434782608695652173913043478260869565217391304347826086957",
+        "short_rate_mm_year": "0.715686274509803921568627450980392156862745098039215686274510",
+        "long_rate_mm_year": "0.715686274509803921568627450980392156862745098039215686274510",
+        "triage_rate_mm_year": "0.715686274509803921568627450980392156862745098039215686274510",
+        "life_triage_days": null,
+        "dimensional": "limit",
+        "trend": "loss"
+      },
+      "leitura_utilizada": "ME-SINT-05-atual",
+      "leitura_uuid": "664d48ce-9f06-4230-b01e-0b01a3c33e51",
+      "calculo_uuid": "c8ea10df-56bb-4279-a1d0-c6710e1904bc",
+      "serie_uuid": "9b6aecc4-2645-4e43-a6af-c24dd012faf3",
+      "ativo_uuid": "b9ea450d-05d7-4e2e-91a2-f4ea3f9715b4",
+      "leituras_uuid": {
+        "ME-SINT-05-inicial": "63e2fbe3-4251-401c-8f55-bcd2264ec386",
+        "ME-SINT-05-anterior": "f9aa3f5c-6025-4dfe-bab1-8ef45243fe48",
+        "ME-SINT-05-atual": "664d48ce-9f06-4230-b01e-0b01a3c33e51"
+      },
+      "snapshot_sistema": {
+        "exact": {
+          "margin_mm": {
+            "numerator": "0",
+            "denominator": "1"
+          },
+          "current_mm": {
+            "numerator": "8",
+            "denominator": "1"
+          },
+          "required_mm": {
+            "numerator": "8",
+            "denominator": "1"
+          },
+          "loss_percent": {
+            "numerator": "300",
+            "denominator": "23"
+          },
+          "long_rate_mm_year": {
+            "numerator": "73",
+            "denominator": "102"
+          },
+          "short_rate_mm_year": {
+            "numerator": "73",
+            "denominator": "102"
+          },
+          "triage_rate_mm_year": {
+            "numerator": "73",
+            "denominator": "102"
+          }
+        },
+        "notes": [],
+        "trend": "loss",
+        "display": {
+          "margin_mm": "0,00",
+          "current_mm": "8,00",
+          "required_mm": "8,00",
+          "loss_percent": "13,04",
+          "life_long_days": "—",
+          "life_short_days": "—",
+          "life_triage_days": "—",
+          "long_rate_mm_year": "0,716",
+          "short_rate_mm_year": "0,716",
+          "triage_rate_mm_year": "0,716"
+        },
+        "warnings": [
+          {
+            "code": "PROCEDURE_TEST",
+            "message": "Motor em modo de teste; procedimento não homologado para emissão operacional."
+          },
+          {
+            "code": "AT_LIMIT",
+            "message": "No limite: saldo zero e sem projeção de vida futura."
+          }
+        ],
+        "margin_mm": "0",
+        "same_pair": false,
+        "current_mm": "8",
+        "dimensional": "limit",
+        "required_mm": "8",
+        "loss_percent": "13.0434782608695652173913043478260869565217391304347826086957",
+        "days_per_year": 365,
+        "triage_reason": "Maior taxa positiva comparável, apenas para triagem; adoção depende do responsável técnico.",
+        "engine_version": "pires-thickness/1.0.0-test",
+        "life_long_days": null,
+        "triage_sources": [
+          "short",
+          "long"
+        ],
+        "life_short_days": null,
+        "life_triage_days": null,
+        "long_rate_mm_year": "0.715686274509803921568627450980392156862745098039215686274510",
+        "long_interval_days": 612,
+        "reference_for_loss": "63e2fbe3-4251-401c-8f55-bcd2264ec386",
+        "short_rate_mm_year": "0.715686274509803921568627450980392156862745098039215686274510",
+        "short_interval_days": 204,
+        "triage_rate_mm_year": "0.715686274509803921568627450980392156862745098039215686274510",
+        "adopted_rate_mm_year": null
+      },
+      "divergencias": [],
+      "status": "COINCIDE_NA_EXECUCAO_SINTETICA",
+      "aceite_engenharia": "PENDENTE",
+      "admin_calculo": "/admin/sistema_pires/thicknesscalculation/c8ea10df-56bb-4279-a1d0-c6710e1904bc/change/",
+      "admin_ativo": "/admin/sistema_pires/asset/b9ea450d-05d7-4e2e-91a2-f4ea3f9715b4/change/",
+      "nova_revisao_tecnica_pendente": false
+    },
+    {
+      "cenario_id": "ME-SINT-06",
+      "cenario": "Atual abaixo da requerida",
+      "estado": "principal",
+      "esperado": {
+        "leitura_utilizada": "ME-SINT-06-atual",
+        "anterior": "ME-SINT-06-anterior",
+        "inicial": "ME-SINT-06-inicial",
+        "motivo_selecao": "Menor leitura válida, representativa e comparável da execução; correção formal substitui apenas para a simulação do estado correspondente",
+        "exact": {
+          "margin_mm": {
+            "numerador": "-7",
+            "denominador": "100"
+          },
+          "loss_percent": {
+            "numerador": "1135",
+            "denominador": "51"
+          },
+          "short_rate_mm_year": {
+            "numerador": "73",
+            "denominador": "20"
+          },
+          "long_rate_mm_year": {
+            "numerador": "16571",
+            "denominador": "12020"
+          },
+          "triage_rate_mm_year": {
+            "numerador": "73",
+            "denominador": "20"
+          }
+        },
+        "consulta": {
+          "margin_mm": "-0.070000000000",
+          "loss_percent": "22.254901960784",
+          "short_rate_mm_year": "3.650000000000",
+          "long_rate_mm_year": "1.378618968386",
+          "triage_rate_mm_year": "3.650000000000"
+        },
+        "life_triage_days": null,
+        "dimensional": "below",
+        "trend": "loss",
+        "resultado_sistema": null,
+        "divergencia_sistema": null,
+        "status": "PENDENTE_EXECUCAO_NA_PLATAFORMA"
+      },
+      "sistema": {
+        "margin_mm": "-0.07",
+        "loss_percent": "22.2549019607843137254901960784313725490196078431372549019608",
+        "short_rate_mm_year": "3.65",
+        "long_rate_mm_year": "1.37861896838602329450915141430948419301164725457570715474210",
+        "triage_rate_mm_year": "3.65",
+        "life_triage_days": null,
+        "dimensional": "below",
+        "trend": "loss"
+      },
+      "leitura_utilizada": "ME-SINT-06-atual",
+      "leitura_uuid": "0a976d03-17b5-4b81-a05a-71f5fc128e91",
+      "calculo_uuid": "1799eafb-eccc-47c4-85d2-503995430923",
+      "serie_uuid": "fcf4dbb0-e390-41b9-8e5f-c1f3dcd66a8d",
+      "ativo_uuid": "7b005770-877c-4fc2-a7a9-70c5e8e9bb35",
+      "leituras_uuid": {
+        "ME-SINT-06-inicial": "cf63eea1-aa33-4c50-af05-a78da30b0526",
+        "ME-SINT-06-anterior": "cb90332f-ebc8-44f8-a385-8f6a4b8fffc6",
+        "ME-SINT-06-atual": "0a976d03-17b5-4b81-a05a-71f5fc128e91"
+      },
+      "snapshot_sistema": {
+        "exact": {
+          "margin_mm": {
+            "numerator": "-7",
+            "denominator": "100"
+          },
+          "current_mm": {
+            "numerator": "793",
+            "denominator": "100"
+          },
+          "required_mm": {
+            "numerator": "8",
+            "denominator": "1"
+          },
+          "loss_percent": {
+            "numerator": "1135",
+            "denominator": "51"
+          },
+          "long_rate_mm_year": {
+            "numerator": "16571",
+            "denominator": "12020"
+          },
+          "short_rate_mm_year": {
+            "numerator": "73",
+            "denominator": "20"
+          },
+          "triage_rate_mm_year": {
+            "numerator": "73",
+            "denominator": "20"
+          }
+        },
+        "notes": [],
+        "trend": "loss",
+        "display": {
+          "margin_mm": "-0,07",
+          "current_mm": "7,93",
+          "required_mm": "8,00",
+          "loss_percent": "22,25",
+          "life_long_days": "—",
+          "life_short_days": "—",
+          "life_triage_days": "—",
+          "long_rate_mm_year": "1,379",
+          "short_rate_mm_year": "3,650",
+          "triage_rate_mm_year": "3,650"
+        },
+        "warnings": [
+          {
+            "code": "PROCEDURE_TEST",
+            "message": "Motor em modo de teste; procedimento não homologado para emissão operacional."
+          },
+          {
+            "code": "BELOW_REQUIRED",
+            "message": "Abaixo do requerido: alerta crítico e revisão técnica imediata."
+          }
+        ],
+        "margin_mm": "-0.07",
+        "same_pair": false,
+        "current_mm": "7.93",
+        "dimensional": "below",
+        "required_mm": "8",
+        "loss_percent": "22.2549019607843137254901960784313725490196078431372549019608",
+        "days_per_year": 365,
+        "triage_reason": "Maior taxa positiva comparável, apenas para triagem; adoção depende do responsável técnico.",
+        "engine_version": "pires-thickness/1.0.0-test",
+        "life_long_days": null,
+        "triage_sources": [
+          "short"
+        ],
+        "life_short_days": null,
+        "life_triage_days": null,
+        "long_rate_mm_year": "1.37861896838602329450915141430948419301164725457570715474210",
+        "long_interval_days": 601,
+        "reference_for_loss": "cf63eea1-aa33-4c50-af05-a78da30b0526",
+        "short_rate_mm_year": "3.65",
+        "short_interval_days": 117,
+        "triage_rate_mm_year": "3.65",
+        "adopted_rate_mm_year": null
+      },
+      "divergencias": [],
+      "status": "COINCIDE_NA_EXECUCAO_SINTETICA",
+      "aceite_engenharia": "PENDENTE",
+      "admin_calculo": "/admin/sistema_pires/thicknesscalculation/1799eafb-eccc-47c4-85d2-503995430923/change/",
+      "admin_ativo": "/admin/sistema_pires/asset/7b005770-877c-4fc2-a7a9-70c5e8e9bb35/change/",
+      "nova_revisao_tecnica_pendente": false
+    },
+    {
+      "cenario_id": "ME-SINT-07",
+      "cenario": "Correção após revisão",
+      "estado": "antes_correcao",
+      "esperado": {
+        "leitura_utilizada": "ME-SINT-07-atual",
+        "anterior": "ME-SINT-07-anterior",
+        "inicial": "ME-SINT-07-inicial",
+        "motivo_selecao": "Menor leitura válida, representativa e comparável da execução; correção formal substitui apenas para a simulação do estado correspondente",
+        "exact": {
+          "margin_mm": {
+            "numerador": "1",
+            "denominador": "1"
+          },
+          "loss_percent": {
+            "numerador": "10",
+            "denominador": "1"
+          },
+          "short_rate_mm_year": {
+            "numerador": "1",
+            "denominador": "2"
+          },
+          "long_rate_mm_year": {
+            "numerador": "1",
+            "denominador": "2"
+          },
+          "triage_rate_mm_year": {
+            "numerador": "1",
+            "denominador": "2"
+          }
+        },
+        "consulta": {
+          "margin_mm": "1.000000000000",
+          "loss_percent": "10.000000000000",
+          "short_rate_mm_year": "0.500000000000",
+          "long_rate_mm_year": "0.500000000000",
+          "triage_rate_mm_year": "0.500000000000"
+        },
+        "life_triage_days": 730,
+        "dimensional": "above",
+        "trend": "loss",
+        "resultado_sistema": null,
+        "divergencia_sistema": null,
+        "status": "PENDENTE_EXECUCAO_NA_PLATAFORMA"
+      },
+      "sistema": {
+        "margin_mm": "1",
+        "loss_percent": "10",
+        "short_rate_mm_year": "0.5",
+        "long_rate_mm_year": "0.5",
+        "triage_rate_mm_year": "0.5",
+        "life_triage_days": 730,
+        "dimensional": "above",
+        "trend": "loss"
+      },
+      "leitura_utilizada": "ME-SINT-07-atual",
+      "leitura_uuid": "55531bea-da9e-49ab-8556-9e1405cd330d",
+      "calculo_uuid": "27f47739-ade4-4d09-93ab-1d7db1a9beb9",
+      "serie_uuid": "5d712a4c-4bf2-431d-a0f5-6af3445afbac",
+      "ativo_uuid": "4cf38a19-b7e8-4cc6-9563-442a4e905184",
+      "leituras_uuid": {
+        "ME-SINT-07-inicial": "142897c9-32cc-4a8a-94f5-daddeba2e3d6",
+        "ME-SINT-07-anterior": "80ab2eed-b037-42c7-b454-894eaaec0178",
+        "ME-SINT-07-atual": "55531bea-da9e-49ab-8556-9e1405cd330d"
+      },
+      "snapshot_sistema": {
+        "exact": {
+          "margin_mm": {
+            "numerator": "1",
+            "denominator": "1"
+          },
+          "current_mm": {
+            "numerator": "9",
+            "denominator": "1"
+          },
+          "required_mm": {
+            "numerator": "8",
+            "denominator": "1"
+          },
+          "loss_percent": {
+            "numerator": "10",
+            "denominator": "1"
+          },
+          "long_rate_mm_year": {
+            "numerator": "1",
+            "denominator": "2"
+          },
+          "short_rate_mm_year": {
+            "numerator": "1",
+            "denominator": "2"
+          },
+          "triage_rate_mm_year": {
+            "numerator": "1",
+            "denominator": "2"
+          }
+        },
+        "notes": [],
+        "trend": "loss",
+        "display": {
+          "margin_mm": "1,00",
+          "current_mm": "9,00",
+          "required_mm": "8,00",
+          "loss_percent": "10,00",
+          "life_long_days": "730 dias",
+          "life_short_days": "730 dias",
+          "life_triage_days": "730 dias",
+          "long_rate_mm_year": "0,500",
+          "short_rate_mm_year": "0,500",
+          "triage_rate_mm_year": "0,500"
+        },
+        "warnings": [
+          {
+            "code": "PROCEDURE_TEST",
+            "message": "Motor em modo de teste; procedimento não homologado para emissão operacional."
+          }
+        ],
+        "margin_mm": "1",
+        "same_pair": false,
+        "current_mm": "9",
+        "dimensional": "above",
+        "required_mm": "8",
+        "loss_percent": "10",
+        "days_per_year": 365,
+        "triage_reason": "Maior taxa positiva comparável, apenas para triagem; adoção depende do responsável técnico.",
+        "engine_version": "pires-thickness/1.0.0-test",
+        "life_long_days": 730,
+        "triage_sources": [
+          "short",
+          "long"
+        ],
+        "life_short_days": 730,
+        "life_triage_days": 730,
+        "long_rate_mm_year": "0.5",
+        "long_interval_days": 730,
+        "reference_for_loss": "142897c9-32cc-4a8a-94f5-daddeba2e3d6",
+        "short_rate_mm_year": "0.5",
+        "short_interval_days": 365,
+        "triage_rate_mm_year": "0.5",
+        "adopted_rate_mm_year": null
+      },
+      "divergencias": [],
+      "status": "COINCIDE_NA_EXECUCAO_SINTETICA",
+      "aceite_engenharia": "PENDENTE",
+      "admin_calculo": "/admin/sistema_pires/thicknesscalculation/27f47739-ade4-4d09-93ab-1d7db1a9beb9/change/",
+      "admin_ativo": "/admin/sistema_pires/asset/4cf38a19-b7e8-4cc6-9563-442a4e905184/change/",
+      "nova_revisao_tecnica_pendente": false
+    },
+    {
+      "cenario_id": "ME-SINT-07",
+      "cenario": "Correção após revisão",
+      "estado": "apos_correcao",
+      "esperado": {
+        "leitura_utilizada": "ME-SINT-07-correcao",
+        "anterior": "ME-SINT-07-anterior",
+        "inicial": "ME-SINT-07-inicial",
+        "motivo_selecao": "Menor leitura válida, representativa e comparável da execução; correção formal substitui apenas para a simulação do estado correspondente",
+        "exact": {
+          "margin_mm": {
+            "numerador": "9",
+            "denominador": "10"
+          },
+          "loss_percent": {
+            "numerador": "11",
+            "denominador": "1"
+          },
+          "short_rate_mm_year": {
+            "numerador": "3",
+            "denominador": "5"
+          },
+          "long_rate_mm_year": {
+            "numerador": "11",
+            "denominador": "20"
+          },
+          "triage_rate_mm_year": {
+            "numerador": "3",
+            "denominador": "5"
+          }
+        },
+        "consulta": {
+          "margin_mm": "0.900000000000",
+          "loss_percent": "11.000000000000",
+          "short_rate_mm_year": "0.600000000000",
+          "long_rate_mm_year": "0.550000000000",
+          "triage_rate_mm_year": "0.600000000000"
+        },
+        "life_triage_days": 547,
+        "dimensional": "above",
+        "trend": "loss",
+        "resultado_sistema": null,
+        "divergencia_sistema": null,
+        "status": "PENDENTE_EXECUCAO_NA_PLATAFORMA"
+      },
+      "sistema": {
+        "margin_mm": "0.9",
+        "loss_percent": "11",
+        "short_rate_mm_year": "0.6",
+        "long_rate_mm_year": "0.55",
+        "triage_rate_mm_year": "0.6",
+        "life_triage_days": 547,
+        "dimensional": "above",
+        "trend": "loss"
+      },
+      "leitura_utilizada": "ME-SINT-07-correcao",
+      "leitura_uuid": "6aec65dd-51bb-487b-a949-60b71407709b",
+      "calculo_uuid": "b592ecee-96c9-4cc0-9bd5-17c884c465a4",
+      "serie_uuid": "5d712a4c-4bf2-431d-a0f5-6af3445afbac",
+      "ativo_uuid": "4cf38a19-b7e8-4cc6-9563-442a4e905184",
+      "leituras_uuid": {
+        "ME-SINT-07-inicial": "142897c9-32cc-4a8a-94f5-daddeba2e3d6",
+        "ME-SINT-07-anterior": "80ab2eed-b037-42c7-b454-894eaaec0178",
+        "ME-SINT-07-atual": "55531bea-da9e-49ab-8556-9e1405cd330d",
+        "ME-SINT-07-correcao": "6aec65dd-51bb-487b-a949-60b71407709b"
+      },
+      "snapshot_sistema": {
+        "exact": {
+          "margin_mm": {
+            "numerator": "9",
+            "denominator": "10"
+          },
+          "current_mm": {
+            "numerator": "89",
+            "denominator": "10"
+          },
+          "required_mm": {
+            "numerator": "8",
+            "denominator": "1"
+          },
+          "loss_percent": {
+            "numerator": "11",
+            "denominator": "1"
+          },
+          "long_rate_mm_year": {
+            "numerator": "11",
+            "denominator": "20"
+          },
+          "short_rate_mm_year": {
+            "numerator": "3",
+            "denominator": "5"
+          },
+          "triage_rate_mm_year": {
+            "numerator": "3",
+            "denominator": "5"
+          }
+        },
+        "notes": [],
+        "trend": "loss",
+        "display": {
+          "margin_mm": "0,90",
+          "current_mm": "8,90",
+          "required_mm": "8,00",
+          "loss_percent": "11,00",
+          "life_long_days": "597 dias",
+          "life_short_days": "547 dias",
+          "life_triage_days": "547 dias",
+          "long_rate_mm_year": "0,550",
+          "short_rate_mm_year": "0,600",
+          "triage_rate_mm_year": "0,600"
+        },
+        "warnings": [
+          {
+            "code": "PROCEDURE_TEST",
+            "message": "Motor em modo de teste; procedimento não homologado para emissão operacional."
+          }
+        ],
+        "margin_mm": "0.9",
+        "same_pair": false,
+        "current_mm": "8.9",
+        "dimensional": "above",
+        "required_mm": "8",
+        "loss_percent": "11",
+        "days_per_year": 365,
+        "triage_reason": "Maior taxa positiva comparável, apenas para triagem; adoção depende do responsável técnico.",
+        "engine_version": "pires-thickness/1.0.0-test",
+        "life_long_days": 597,
+        "triage_sources": [
+          "short"
+        ],
+        "life_short_days": 547,
+        "life_triage_days": 547,
+        "long_rate_mm_year": "0.55",
+        "long_interval_days": 730,
+        "reference_for_loss": "142897c9-32cc-4a8a-94f5-daddeba2e3d6",
+        "short_rate_mm_year": "0.6",
+        "short_interval_days": 365,
+        "triage_rate_mm_year": "0.6",
+        "adopted_rate_mm_year": null
+      },
+      "divergencias": [],
+      "status": "COINCIDE_NA_EXECUCAO_SINTETICA",
+      "aceite_engenharia": "PENDENTE",
+      "admin_calculo": "/admin/sistema_pires/thicknesscalculation/b592ecee-96c9-4cc0-9bd5-17c884c465a4/change/",
+      "admin_ativo": "/admin/sistema_pires/asset/4cf38a19-b7e8-4cc6-9563-442a4e905184/change/",
+      "nova_revisao_tecnica_pendente": true
+    }
+  ]
+}

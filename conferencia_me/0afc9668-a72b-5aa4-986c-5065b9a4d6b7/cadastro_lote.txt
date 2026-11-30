@@ -1,0 +1,32 @@
+CADASTRO SINTETICO DE ME
+[SINTETICO ME] LOTE-ME-SINT-2026-11-30-30112026
+Lote: LOTE-ME-SINT-2026-11-30-30112026
+Empresa UUID: 0afc9668-a72b-5aa4-986c-5065b9a4d6b7
+Criado em: 2026-11-30T22:31:34.231551+00:00
+Admin: /admin/sistema_pires/company/0afc9668-a72b-5aa4-986c-5065b9a4d6b7/change/
+Aceite técnico PENDENTE. Nenhum relatório oficial foi emitido.
+
+ME-SINT-01 / principal: COINCIDE_NA_EXECUCAO_SINTETICA
+Cálculo: 205f98b3-6b09-459f-88f0-bc7e001326ee
+Admin: /admin/sistema_pires/thicknesscalculation/205f98b3-6b09-459f-88f0-bc7e001326ee/change/
+ME-SINT-02 / principal: COINCIDE_NA_EXECUCAO_SINTETICA
+Cálculo: d088ef30-45a0-475f-b6ae-20eeac6528d1
+Admin: /admin/sistema_pires/thicknesscalculation/d088ef30-45a0-475f-b6ae-20eeac6528d1/change/
+ME-SINT-03 / principal: COINCIDE_NA_EXECUCAO_SINTETICA
+Cálculo: 485cb9b5-4f0f-44c6-aad8-b2957f170ecc
+Admin: /admin/sistema_pires/thicknesscalculation/485cb9b5-4f0f-44c6-aad8-b2957f170ecc/change/
+ME-SINT-04 / principal: COINCIDE_NA_EXECUCAO_SINTETICA
+Cálculo: cb6c1c27-7775-4e16-9d6e-f50d94d32226
+Admin: /admin/sistema_pires/thicknesscalculation/cb6c1c27-7775-4e16-9d6e-f50d94d32226/change/
+ME-SINT-05 / principal: COINCIDE_NA_EXECUCAO_SINTETICA
+Cálculo: c8ea10df-56bb-4279-a1d0-c6710e1904bc
+Admin: /admin/sistema_pires/thicknesscalculation/c8ea10df-56bb-4279-a1d0-c6710e1904bc/change/
+ME-SINT-06 / principal: COINCIDE_NA_EXECUCAO_SINTETICA
+Cálculo: 1799eafb-eccc-47c4-85d2-503995430923
+Admin: /admin/sistema_pires/thicknesscalculation/1799eafb-eccc-47c4-85d2-503995430923/change/
+ME-SINT-07 / antes_correcao: COINCIDE_NA_EXECUCAO_SINTETICA
+Cálculo: 27f47739-ade4-4d09-93ab-1d7db1a9beb9
+Admin: /admin/sistema_pires/thicknesscalculation/27f47739-ade4-4d09-93ab-1d7db1a9beb9/change/
+ME-SINT-07 / apos_correcao: COINCIDE_NA_EXECUCAO_SINTETICA
+Cálculo: b592ecee-96c9-4cc0-9bd5-17c884c465a4
+Admin: /admin/sistema_pires/thicknesscalculation/b592ecee-96c9-4cc0-9bd5-17c884c465a4/change/

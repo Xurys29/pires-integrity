@@ -1,0 +1,1192 @@
+{
+  "identificacao": "LOTE-ME-SINT-2026-11-30-30112026",
+  "seed": 30112026,
+  "data_base": "2026-11-30",
+  "faker_version": "40.63.0",
+  "origem": "SINTETICA",
+  "casos": [
+    {
+      "id": "ME-SINT-01",
+      "tipo": "normal",
+      "cenario": "Normal com taxas distintas",
+      "ficticio": true,
+      "cliente_ficticio": "SINTÉTICO - da Paz - ME",
+      "unidade_ficticia": "Camargo",
+      "responsavel_ficticio": "FICTÍCIO - Gabriela Sousa",
+      "ativo": "TAG-SINT-001",
+      "componente": "TRECHO-A",
+      "ponto": "P01",
+      "posicao": "0G",
+      "serie": "ME-SINT-01-SERIE-01",
+      "nominal": {
+        "valor": "14.00",
+        "unidade": "mm",
+        "origem": "Catálogo fictício; não participa dos cálculos"
+      },
+      "metodo": "UT-SINT",
+      "resolucao_origem": "0.01",
+      "condicao_servico": "DEMONSTRACAO",
+      "isometrico": {
+        "codigo": "ISO-SINT-01",
+        "revisao": "01",
+        "folha": "1",
+        "localizacao": "Trecho e posição fictícios, sem representação de equipamento real"
+      },
+      "instrumento": {
+        "codigo": "UT-SINT-01",
+        "tipo": "Ultrassom fictício",
+        "calibracao_simulada_desde": "2023-11-26",
+        "calibracao_simulada_ate": "2027-11-30",
+        "certificado_real": null
+      },
+      "procedimento": {
+        "codigo": "ME-SINT",
+        "revisao": "TESTE-01",
+        "situacao": "NAO_HOMOLOGADO"
+      },
+      "requisito": {
+        "valor": "8",
+        "unidade": "mm",
+        "origem": "Premissa fictícia de teste",
+        "memoria": "Valor fornecido para exercitar o software; não é dimensionamento de equipamento",
+        "vigencia_desde": "2024-03-05",
+        "aprovado_apenas_como_premissa_do_cenario": true,
+        "aprovacao_real": null
+      },
+      "premissas": [
+        "Mesma posição e parede física",
+        "Mesmo método e condição de serviço",
+        "Comparabilidade aceita exclusivamente para simulação",
+        "Dias corridos divididos por 365"
+      ],
+      "evidencias": {
+        "situacao": "A_PREPARAR_NA_BASE_DE_TESTE",
+        "necessarias": [
+          "foto do ponto/local",
+          "foto da leitura"
+        ],
+        "arquivos_existentes": []
+      },
+      "leituras": [
+        {
+          "id": "ME-SINT-01-inicial",
+          "papel": "inicial",
+          "valor": "12.43",
+          "unidade": "mm",
+          "data": "2024-12-30",
+          "execucao": "ME-SINT-01-EXEC-2024-12-30",
+          "decisao_simulada": "valid",
+          "representativa": true,
+          "comparavel": true,
+          "referencia_inicial_aprovada_no_cenario": true,
+          "corrige": null,
+          "aprovacao_real": null,
+          "motivo_simulado": "Leitura representativa no cenário sintético"
+        },
+        {
+          "id": "ME-SINT-01-anterior",
+          "papel": "anterior",
+          "valor": "11.17",
+          "unidade": "mm",
+          "data": "2026-08-19",
+          "execucao": "ME-SINT-01-EXEC-2026-08-19",
+          "decisao_simulada": "valid",
+          "representativa": true,
+          "comparavel": true,
+          "referencia_inicial_aprovada_no_cenario": false,
+          "corrige": null,
+          "aprovacao_real": null,
+          "motivo_simulado": "Leitura representativa no cenário sintético"
+        },
+        {
+          "id": "ME-SINT-01-atual",
+          "papel": "atual",
+          "valor": "10.29",
+          "unidade": "mm",
+          "data": "2026-11-30",
+          "execucao": "ME-SINT-01-EXEC-2026-11-30",
+          "decisao_simulada": "valid",
+          "representativa": true,
+          "comparavel": true,
+          "referencia_inicial_aprovada_no_cenario": false,
+          "corrige": null,
+          "aprovacao_real": null,
+          "motivo_simulado": "Leitura representativa no cenário sintético"
+        }
+      ],
+      "estados": [
+        {
+          "id": "principal",
+          "descricao": "Normal com taxas distintas",
+          "excluir_ids": [],
+          "esperado": {
+            "leitura_utilizada": "ME-SINT-01-atual",
+            "anterior": "ME-SINT-01-anterior",
+            "inicial": "ME-SINT-01-inicial",
+            "motivo_selecao": "Menor leitura válida, representativa e comparável da execução; correção formal substitui apenas para a simulação do estado correspondente",
+            "exact": {
+              "margin_mm": {
+                "numerador": "229",
+                "denominador": "100"
+              },
+              "loss_percent": {
+                "numerador": "21400",
+                "denominador": "1243"
+              },
+              "short_rate_mm_year": {
+                "numerador": "1606",
+                "denominador": "515"
+              },
+              "long_rate_mm_year": {
+                "numerador": "7811",
+                "denominador": "7000"
+              },
+              "triage_rate_mm_year": {
+                "numerador": "1606",
+                "denominador": "515"
+              }
+            },
+            "consulta": {
+              "margin_mm": "2.290000000000",
+              "loss_percent": "17.216411906677",
+              "short_rate_mm_year": "3.118446601942",
+              "long_rate_mm_year": "1.115857142857",
+              "triage_rate_mm_year": "3.118446601942"
+            },
+            "life_triage_days": 268,
+            "dimensional": "above",
+            "trend": "loss",
+            "resultado_sistema": null,
+            "divergencia_sistema": null,
+            "status": "PENDENTE_EXECUCAO_NA_PLATAFORMA"
+          }
+        }
+      ],
+      "aceite_engenharia": "PENDENTE"
+    },
+    {
+      "id": "ME-SINT-02",
+      "tipo": "sem_historico",
+      "cenario": "Sem histórico suficiente",
+      "ficticio": true,
+      "cliente_ficticio": "SINTÉTICO - Farias",
+      "unidade_ficticia": "Albuquerque",
+      "responsavel_ficticio": "FICTÍCIO - Laís Santos",
+      "ativo": "TAG-SINT-002",
+      "componente": "TRECHO-A",
+      "ponto": "P01",
+      "posicao": "0G",
+      "serie": "ME-SINT-02-SERIE-01",
+      "nominal": {
+        "valor": "14.00",
+        "unidade": "mm",
+        "origem": "Catálogo fictício; não participa dos cálculos"
+      },
+      "metodo": "UT-SINT",
+      "resolucao_origem": "0.01",
+      "condicao_servico": "DEMONSTRACAO",
+      "isometrico": {
+        "codigo": "ISO-SINT-02",
+        "revisao": "01",
+        "folha": "1",
+        "localizacao": "Trecho e posição fictícios, sem representação de equipamento real"
+      },
+      "instrumento": {
+        "codigo": "UT-SINT-02",
+        "tipo": "Ultrassom fictício",
+        "calibracao_simulada_desde": "2023-11-26",
+        "calibracao_simulada_ate": "2027-11-30",
+        "certificado_real": null
+      },
+      "procedimento": {
+        "codigo": "ME-SINT",
+        "revisao": "TESTE-01",
+        "situacao": "NAO_HOMOLOGADO"
+      },
+      "requisito": {
+        "valor": "8",
+        "unidade": "mm",
+        "origem": "Premissa fictícia de teste",
+        "memoria": "Valor fornecido para exercitar o software; não é dimensionamento de equipamento",
+        "vigencia_desde": "2024-03-05",
+        "aprovado_apenas_como_premissa_do_cenario": true,
+        "aprovacao_real": null
+      },
+      "premissas": [
+        "Mesma posição e parede física",
+        "Mesmo método e condição de serviço",
+        "Comparabilidade aceita exclusivamente para simulação",
+        "Dias corridos divididos por 365"
+      ],
+      "evidencias": {
+        "situacao": "A_PREPARAR_NA_BASE_DE_TESTE",
+        "necessarias": [
+          "foto do ponto/local",
+          "foto da leitura"
+        ],
+        "arquivos_existentes": []
+      },
+      "leituras": [
+        {
+          "id": "ME-SINT-02-atual",
+          "papel": "atual",
+          "valor": "9.20",
+          "unidade": "mm",
+          "data": "2026-11-30",
+          "execucao": "ME-SINT-02-EXEC-2026-11-30",
+          "decisao_simulada": "valid",
+          "representativa": true,
+          "comparavel": true,
+          "referencia_inicial_aprovada_no_cenario": false,
+          "corrige": null,
+          "aprovacao_real": null,
+          "motivo_simulado": "Leitura representativa no cenário sintético"
+        }
+      ],
+      "estados": [
+        {
+          "id": "principal",
+          "descricao": "Sem histórico suficiente",
+          "excluir_ids": [],
+          "esperado": {
+            "leitura_utilizada": "ME-SINT-02-atual",
+            "anterior": null,
+            "inicial": null,
+            "motivo_selecao": "Menor leitura válida, representativa e comparável da execução; correção formal substitui apenas para a simulação do estado correspondente",
+            "exact": {
+              "margin_mm": {
+                "numerador": "6",
+                "denominador": "5"
+              },
+              "loss_percent": null,
+              "short_rate_mm_year": null,
+              "long_rate_mm_year": null,
+              "triage_rate_mm_year": null
+            },
+            "consulta": {
+              "margin_mm": "1.200000000000",
+              "loss_percent": "",
+              "short_rate_mm_year": "",
+              "long_rate_mm_year": "",
+              "triage_rate_mm_year": ""
+            },
+            "life_triage_days": null,
+            "dimensional": "above",
+            "trend": "insufficient",
+            "resultado_sistema": null,
+            "divergencia_sistema": null,
+            "status": "PENDENTE_EXECUCAO_NA_PLATAFORMA"
+          }
+        }
+      ],
+      "aceite_engenharia": "PENDENTE"
+    },
+    {
+      "id": "ME-SINT-03",
+      "tipo": "repetidas",
+      "cenario": "Leituras repetidas válidas e uma invalidada",
+      "ficticio": true,
+      "cliente_ficticio": "SINTÉTICO - Castro",
+      "unidade_ficticia": "Cunha",
+      "responsavel_ficticio": "FICTÍCIO - Mirella Silveira",
+      "ativo": "TAG-SINT-003",
+      "componente": "TRECHO-A",
+      "ponto": "P01",
+      "posicao": "0G",
+      "serie": "ME-SINT-03-SERIE-01",
+      "nominal": {
+        "valor": "14.00",
+        "unidade": "mm",
+        "origem": "Catálogo fictício; não participa dos cálculos"
+      },
+      "metodo": "UT-SINT",
+      "resolucao_origem": "0.01",
+      "condicao_servico": "DEMONSTRACAO",
+      "isometrico": {
+        "codigo": "ISO-SINT-03",
+        "revisao": "01",
+        "folha": "1",
+        "localizacao": "Trecho e posição fictícios, sem representação de equipamento real"
+      },
+      "instrumento": {
+        "codigo": "UT-SINT-03",
+        "tipo": "Ultrassom fictício",
+        "calibracao_simulada_desde": "2023-11-26",
+        "calibracao_simulada_ate": "2027-11-30",
+        "certificado_real": null
+      },
+      "procedimento": {
+        "codigo": "ME-SINT",
+        "revisao": "TESTE-01",
+        "situacao": "NAO_HOMOLOGADO"
+      },
+      "requisito": {
+        "valor": "9.50",
+        "unidade": "mm",
+        "origem": "Premissa fictícia de teste",
+        "memoria": "Valor fornecido para exercitar o software; não é dimensionamento de equipamento",
+        "vigencia_desde": "2024-03-05",
+        "aprovado_apenas_como_premissa_do_cenario": true,
+        "aprovacao_real": null
+      },
+      "premissas": [
+        "Mesma posição e parede física",
+        "Mesmo método e condição de serviço",
+        "Comparabilidade aceita exclusivamente para simulação",
+        "Dias corridos divididos por 365"
+      ],
+      "evidencias": {
+        "situacao": "A_PREPARAR_NA_BASE_DE_TESTE",
+        "necessarias": [
+          "foto do ponto/local",
+          "foto da leitura"
+        ],
+        "arquivos_existentes": []
+      },
+      "leituras": [
+        {
+          "id": "ME-SINT-03-inicial",
+          "papel": "inicial",
+          "valor": "12.20",
+          "unidade": "mm",
+          "data": "2024-06-13",
+          "execucao": "ME-SINT-03-EXEC-2024-06-13",
+          "decisao_simulada": "valid",
+          "representativa": true,
+          "comparavel": true,
+          "referencia_inicial_aprovada_no_cenario": true,
+          "corrige": null,
+          "aprovacao_real": null,
+          "motivo_simulado": "Leitura representativa no cenário sintético"
+        },
+        {
+          "id": "ME-SINT-03-anterior",
+          "papel": "anterior",
+          "valor": "11.80",
+          "unidade": "mm",
+          "data": "2026-03-15",
+          "execucao": "ME-SINT-03-EXEC-2026-03-15",
+          "decisao_simulada": "valid",
+          "representativa": true,
+          "comparavel": true,
+          "referencia_inicial_aprovada_no_cenario": false,
+          "corrige": null,
+          "aprovacao_real": null,
+          "motivo_simulado": "Leitura representativa no cenário sintético"
+        },
+        {
+          "id": "ME-SINT-03-atual_1",
+          "papel": "atual_1",
+          "valor": "11.40",
+          "unidade": "mm",
+          "data": "2026-11-30",
+          "execucao": "ME-SINT-03-EXEC-2026-11-30",
+          "decisao_simulada": "valid",
+          "representativa": true,
+          "comparavel": true,
+          "referencia_inicial_aprovada_no_cenario": false,
+          "corrige": null,
+          "aprovacao_real": null,
+          "motivo_simulado": "Leitura representativa no cenário sintético"
+        },
+        {
+          "id": "ME-SINT-03-atual_2",
+          "papel": "atual_2",
+          "valor": "11.20",
+          "unidade": "mm",
+          "data": "2026-11-30",
+          "execucao": "ME-SINT-03-EXEC-2026-11-30",
+          "decisao_simulada": "valid",
+          "representativa": true,
+          "comparavel": true,
+          "referencia_inicial_aprovada_no_cenario": false,
+          "corrige": null,
+          "aprovacao_real": null,
+          "motivo_simulado": "Leitura representativa no cenário sintético"
+        },
+        {
+          "id": "ME-SINT-03-atual_3",
+          "papel": "atual_3",
+          "valor": "11.30",
+          "unidade": "mm",
+          "data": "2026-11-30",
+          "execucao": "ME-SINT-03-EXEC-2026-11-30",
+          "decisao_simulada": "valid",
+          "representativa": true,
+          "comparavel": true,
+          "referencia_inicial_aprovada_no_cenario": false,
+          "corrige": null,
+          "aprovacao_real": null,
+          "motivo_simulado": "Leitura representativa no cenário sintético"
+        },
+        {
+          "id": "ME-SINT-03-atual_4",
+          "papel": "atual_4",
+          "valor": "9.00",
+          "unidade": "mm",
+          "data": "2026-11-30",
+          "execucao": "ME-SINT-03-EXEC-2026-11-30",
+          "decisao_simulada": "invalid",
+          "representativa": false,
+          "comparavel": true,
+          "referencia_inicial_aprovada_no_cenario": false,
+          "corrige": null,
+          "aprovacao_real": null,
+          "motivo_simulado": "Discrepância invalidada após conferência fictícia"
+        }
+      ],
+      "estados": [
+        {
+          "id": "principal",
+          "descricao": "Leituras repetidas válidas e uma invalidada",
+          "excluir_ids": [],
+          "esperado": {
+            "leitura_utilizada": "ME-SINT-03-atual_2",
+            "anterior": "ME-SINT-03-anterior",
+            "inicial": "ME-SINT-03-inicial",
+            "motivo_selecao": "Menor leitura válida, representativa e comparável da execução; correção formal substitui apenas para a simulação do estado correspondente",
+            "exact": {
+              "margin_mm": {
+                "numerador": "17",
+                "denominador": "10"
+              },
+              "loss_percent": {
+                "numerador": "500",
+                "denominador": "61"
+              },
+              "short_rate_mm_year": {
+                "numerador": "219",
+                "denominador": "260"
+              },
+              "long_rate_mm_year": {
+                "numerador": "73",
+                "denominador": "180"
+              },
+              "triage_rate_mm_year": {
+                "numerador": "219",
+                "denominador": "260"
+              }
+            },
+            "consulta": {
+              "margin_mm": "1.700000000000",
+              "loss_percent": "8.196721311475",
+              "short_rate_mm_year": "0.842307692308",
+              "long_rate_mm_year": "0.405555555556",
+              "triage_rate_mm_year": "0.842307692308"
+            },
+            "life_triage_days": 736,
+            "dimensional": "above",
+            "trend": "loss",
+            "resultado_sistema": null,
+            "divergencia_sistema": null,
+            "status": "PENDENTE_EXECUCAO_NA_PLATAFORMA"
+          }
+        }
+      ],
+      "aceite_engenharia": "PENDENTE"
+    },
+    {
+      "id": "ME-SINT-04",
+      "tipo": "aumento",
+      "cenario": "Atual maior que as referências",
+      "ficticio": true,
+      "cliente_ficticio": "SINTÉTICO - Cirino",
+      "unidade_ficticia": "Mendonça das Flores",
+      "responsavel_ficticio": "FICTÍCIO - Ísis Câmara",
+      "ativo": "TAG-SINT-004",
+      "componente": "TRECHO-A",
+      "ponto": "P01",
+      "posicao": "0G",
+      "serie": "ME-SINT-04-SERIE-01",
+      "nominal": {
+        "valor": "14.00",
+        "unidade": "mm",
+        "origem": "Catálogo fictício; não participa dos cálculos"
+      },
+      "metodo": "UT-SINT",
+      "resolucao_origem": "0.01",
+      "condicao_servico": "DEMONSTRACAO",
+      "isometrico": {
+        "codigo": "ISO-SINT-04",
+        "revisao": "01",
+        "folha": "1",
+        "localizacao": "Trecho e posição fictícios, sem representação de equipamento real"
+      },
+      "instrumento": {
+        "codigo": "UT-SINT-04",
+        "tipo": "Ultrassom fictício",
+        "calibracao_simulada_desde": "2023-11-26",
+        "calibracao_simulada_ate": "2027-11-30",
+        "certificado_real": null
+      },
+      "procedimento": {
+        "codigo": "ME-SINT",
+        "revisao": "TESTE-01",
+        "situacao": "NAO_HOMOLOGADO"
+      },
+      "requisito": {
+        "valor": "8",
+        "unidade": "mm",
+        "origem": "Premissa fictícia de teste",
+        "memoria": "Valor fornecido para exercitar o software; não é dimensionamento de equipamento",
+        "vigencia_desde": "2024-03-05",
+        "aprovado_apenas_como_premissa_do_cenario": true,
+        "aprovacao_real": null
+      },
+      "premissas": [
+        "Mesma posição e parede física",
+        "Mesmo método e condição de serviço",
+        "Comparabilidade aceita exclusivamente para simulação",
+        "Dias corridos divididos por 365"
+      ],
+      "evidencias": {
+        "situacao": "A_PREPARAR_NA_BASE_DE_TESTE",
+        "necessarias": [
+          "foto do ponto/local",
+          "foto da leitura"
+        ],
+        "arquivos_existentes": []
+      },
+      "leituras": [
+        {
+          "id": "ME-SINT-04-inicial",
+          "papel": "inicial",
+          "valor": "10.20",
+          "unidade": "mm",
+          "data": "2024-09-11",
+          "execucao": "ME-SINT-04-EXEC-2024-09-11",
+          "decisao_simulada": "valid",
+          "representativa": true,
+          "comparavel": true,
+          "referencia_inicial_aprovada_no_cenario": true,
+          "corrige": null,
+          "aprovacao_real": null,
+          "motivo_simulado": "Leitura representativa no cenário sintético"
+        },
+        {
+          "id": "ME-SINT-04-anterior",
+          "papel": "anterior",
+          "valor": "10.10",
+          "unidade": "mm",
+          "data": "2026-04-27",
+          "execucao": "ME-SINT-04-EXEC-2026-04-27",
+          "decisao_simulada": "valid",
+          "representativa": true,
+          "comparavel": true,
+          "referencia_inicial_aprovada_no_cenario": false,
+          "corrige": null,
+          "aprovacao_real": null,
+          "motivo_simulado": "Leitura representativa no cenário sintético"
+        },
+        {
+          "id": "ME-SINT-04-atual",
+          "papel": "atual",
+          "valor": "10.40",
+          "unidade": "mm",
+          "data": "2026-11-30",
+          "execucao": "ME-SINT-04-EXEC-2026-11-30",
+          "decisao_simulada": "valid",
+          "representativa": true,
+          "comparavel": true,
+          "referencia_inicial_aprovada_no_cenario": false,
+          "corrige": null,
+          "aprovacao_real": null,
+          "motivo_simulado": "Leitura representativa no cenário sintético"
+        }
+      ],
+      "estados": [
+        {
+          "id": "principal",
+          "descricao": "Atual maior que as referências",
+          "excluir_ids": [],
+          "esperado": {
+            "leitura_utilizada": "ME-SINT-04-atual",
+            "anterior": "ME-SINT-04-anterior",
+            "inicial": "ME-SINT-04-inicial",
+            "motivo_selecao": "Menor leitura válida, representativa e comparável da execução; correção formal substitui apenas para a simulação do estado correspondente",
+            "exact": {
+              "margin_mm": {
+                "numerador": "12",
+                "denominador": "5"
+              },
+              "loss_percent": {
+                "numerador": "-100",
+                "denominador": "51"
+              },
+              "short_rate_mm_year": {
+                "numerador": "-219",
+                "denominador": "434"
+              },
+              "long_rate_mm_year": {
+                "numerador": "-73",
+                "denominador": "810"
+              },
+              "triage_rate_mm_year": null
+            },
+            "consulta": {
+              "margin_mm": "2.400000000000",
+              "loss_percent": "-1.960784313725",
+              "short_rate_mm_year": "-0.504608294931",
+              "long_rate_mm_year": "-0.090123456790",
+              "triage_rate_mm_year": ""
+            },
+            "life_triage_days": null,
+            "dimensional": "above",
+            "trend": "review",
+            "resultado_sistema": null,
+            "divergencia_sistema": null,
+            "status": "PENDENTE_EXECUCAO_NA_PLATAFORMA"
+          }
+        }
+      ],
+      "aceite_engenharia": "PENDENTE"
+    },
+    {
+      "id": "ME-SINT-05",
+      "tipo": "no_limite",
+      "cenario": "Atual igual à requerida",
+      "ficticio": true,
+      "cliente_ficticio": "SINTÉTICO - Carvalho",
+      "unidade_ficticia": "Castro",
+      "responsavel_ficticio": "FICTÍCIO - Larissa Mendes",
+      "ativo": "TAG-SINT-005",
+      "componente": "TRECHO-A",
+      "ponto": "P01",
+      "posicao": "0G",
+      "serie": "ME-SINT-05-SERIE-01",
+      "nominal": {
+        "valor": "14.00",
+        "unidade": "mm",
+        "origem": "Catálogo fictício; não participa dos cálculos"
+      },
+      "metodo": "UT-SINT",
+      "resolucao_origem": "0.01",
+      "condicao_servico": "DEMONSTRACAO",
+      "isometrico": {
+        "codigo": "ISO-SINT-05",
+        "revisao": "01",
+        "folha": "1",
+        "localizacao": "Trecho e posição fictícios, sem representação de equipamento real"
+      },
+      "instrumento": {
+        "codigo": "UT-SINT-05",
+        "tipo": "Ultrassom fictício",
+        "calibracao_simulada_desde": "2023-11-26",
+        "calibracao_simulada_ate": "2027-11-30",
+        "certificado_real": null
+      },
+      "procedimento": {
+        "codigo": "ME-SINT",
+        "revisao": "TESTE-01",
+        "situacao": "NAO_HOMOLOGADO"
+      },
+      "requisito": {
+        "valor": "8",
+        "unidade": "mm",
+        "origem": "Premissa fictícia de teste",
+        "memoria": "Valor fornecido para exercitar o software; não é dimensionamento de equipamento",
+        "vigencia_desde": "2024-03-05",
+        "aprovado_apenas_como_premissa_do_cenario": true,
+        "aprovacao_real": null
+      },
+      "premissas": [
+        "Mesma posição e parede física",
+        "Mesmo método e condição de serviço",
+        "Comparabilidade aceita exclusivamente para simulação",
+        "Dias corridos divididos por 365"
+      ],
+      "evidencias": {
+        "situacao": "A_PREPARAR_NA_BASE_DE_TESTE",
+        "necessarias": [
+          "foto do ponto/local",
+          "foto da leitura"
+        ],
+        "arquivos_existentes": []
+      },
+      "leituras": [
+        {
+          "id": "ME-SINT-05-inicial",
+          "papel": "inicial",
+          "valor": "9.20",
+          "unidade": "mm",
+          "data": "2025-03-28",
+          "execucao": "ME-SINT-05-EXEC-2025-03-28",
+          "decisao_simulada": "valid",
+          "representativa": true,
+          "comparavel": true,
+          "referencia_inicial_aprovada_no_cenario": true,
+          "corrige": null,
+          "aprovacao_real": null,
+          "motivo_simulado": "Leitura representativa no cenário sintético"
+        },
+        {
+          "id": "ME-SINT-05-anterior",
+          "papel": "anterior",
+          "valor": "8.40",
+          "unidade": "mm",
+          "data": "2026-05-10",
+          "execucao": "ME-SINT-05-EXEC-2026-05-10",
+          "decisao_simulada": "valid",
+          "representativa": true,
+          "comparavel": true,
+          "referencia_inicial_aprovada_no_cenario": false,
+          "corrige": null,
+          "aprovacao_real": null,
+          "motivo_simulado": "Leitura representativa no cenário sintético"
+        },
+        {
+          "id": "ME-SINT-05-atual",
+          "papel": "atual",
+          "valor": "8",
+          "unidade": "mm",
+          "data": "2026-11-30",
+          "execucao": "ME-SINT-05-EXEC-2026-11-30",
+          "decisao_simulada": "valid",
+          "representativa": true,
+          "comparavel": true,
+          "referencia_inicial_aprovada_no_cenario": false,
+          "corrige": null,
+          "aprovacao_real": null,
+          "motivo_simulado": "Leitura representativa no cenário sintético"
+        }
+      ],
+      "estados": [
+        {
+          "id": "principal",
+          "descricao": "Atual igual à requerida",
+          "excluir_ids": [],
+          "esperado": {
+            "leitura_utilizada": "ME-SINT-05-atual",
+            "anterior": "ME-SINT-05-anterior",
+            "inicial": "ME-SINT-05-inicial",
+            "motivo_selecao": "Menor leitura válida, representativa e comparável da execução; correção formal substitui apenas para a simulação do estado correspondente",
+            "exact": {
+              "margin_mm": {
+                "numerador": "0",
+                "denominador": "1"
+              },
+              "loss_percent": {
+                "numerador": "300",
+                "denominador": "23"
+              },
+              "short_rate_mm_year": {
+                "numerador": "73",
+                "denominador": "102"
+              },
+              "long_rate_mm_year": {
+                "numerador": "73",
+                "denominador": "102"
+              },
+              "triage_rate_mm_year": {
+                "numerador": "73",
+                "denominador": "102"
+              }
+            },
+            "consulta": {
+              "margin_mm": "0.000000000000",
+              "loss_percent": "13.043478260870",
+              "short_rate_mm_year": "0.715686274510",
+              "long_rate_mm_year": "0.715686274510",
+              "triage_rate_mm_year": "0.715686274510"
+            },
+            "life_triage_days": null,
+            "dimensional": "limit",
+            "trend": "loss",
+            "resultado_sistema": null,
+            "divergencia_sistema": null,
+            "status": "PENDENTE_EXECUCAO_NA_PLATAFORMA"
+          }
+        }
+      ],
+      "aceite_engenharia": "PENDENTE"
+    },
+    {
+      "id": "ME-SINT-06",
+      "tipo": "abaixo",
+      "cenario": "Atual abaixo da requerida",
+      "ficticio": true,
+      "cliente_ficticio": "SINTÉTICO - da Paz",
+      "unidade_ficticia": "Oliveira",
+      "responsavel_ficticio": "FICTÍCIO - João Vitor Novais",
+      "ativo": "TAG-SINT-006",
+      "componente": "TRECHO-A",
+      "ponto": "P01",
+      "posicao": "0G",
+      "serie": "ME-SINT-06-SERIE-01",
+      "nominal": {
+        "valor": "14.00",
+        "unidade": "mm",
+        "origem": "Catálogo fictício; não participa dos cálculos"
+      },
+      "metodo": "UT-SINT",
+      "resolucao_origem": "0.01",
+      "condicao_servico": "DEMONSTRACAO",
+      "isometrico": {
+        "codigo": "ISO-SINT-06",
+        "revisao": "01",
+        "folha": "1",
+        "localizacao": "Trecho e posição fictícios, sem representação de equipamento real"
+      },
+      "instrumento": {
+        "codigo": "UT-SINT-06",
+        "tipo": "Ultrassom fictício",
+        "calibracao_simulada_desde": "2023-11-26",
+        "calibracao_simulada_ate": "2027-11-30",
+        "certificado_real": null
+      },
+      "procedimento": {
+        "codigo": "ME-SINT",
+        "revisao": "TESTE-01",
+        "situacao": "NAO_HOMOLOGADO"
+      },
+      "requisito": {
+        "valor": "8",
+        "unidade": "mm",
+        "origem": "Premissa fictícia de teste",
+        "memoria": "Valor fornecido para exercitar o software; não é dimensionamento de equipamento",
+        "vigencia_desde": "2024-03-05",
+        "aprovado_apenas_como_premissa_do_cenario": true,
+        "aprovacao_real": null
+      },
+      "premissas": [
+        "Mesma posição e parede física",
+        "Mesmo método e condição de serviço",
+        "Comparabilidade aceita exclusivamente para simulação",
+        "Dias corridos divididos por 365"
+      ],
+      "evidencias": {
+        "situacao": "A_PREPARAR_NA_BASE_DE_TESTE",
+        "necessarias": [
+          "foto do ponto/local",
+          "foto da leitura"
+        ],
+        "arquivos_existentes": []
+      },
+      "leituras": [
+        {
+          "id": "ME-SINT-06-inicial",
+          "papel": "inicial",
+          "valor": "10.20",
+          "unidade": "mm",
+          "data": "2025-04-08",
+          "execucao": "ME-SINT-06-EXEC-2025-04-08",
+          "decisao_simulada": "valid",
+          "representativa": true,
+          "comparavel": true,
+          "referencia_inicial_aprovada_no_cenario": true,
+          "corrige": null,
+          "aprovacao_real": null,
+          "motivo_simulado": "Leitura representativa no cenário sintético"
+        },
+        {
+          "id": "ME-SINT-06-anterior",
+          "papel": "anterior",
+          "valor": "9.10",
+          "unidade": "mm",
+          "data": "2026-08-05",
+          "execucao": "ME-SINT-06-EXEC-2026-08-05",
+          "decisao_simulada": "valid",
+          "representativa": true,
+          "comparavel": true,
+          "referencia_inicial_aprovada_no_cenario": false,
+          "corrige": null,
+          "aprovacao_real": null,
+          "motivo_simulado": "Leitura representativa no cenário sintético"
+        },
+        {
+          "id": "ME-SINT-06-atual",
+          "papel": "atual",
+          "valor": "7.93",
+          "unidade": "mm",
+          "data": "2026-11-30",
+          "execucao": "ME-SINT-06-EXEC-2026-11-30",
+          "decisao_simulada": "valid",
+          "representativa": true,
+          "comparavel": true,
+          "referencia_inicial_aprovada_no_cenario": false,
+          "corrige": null,
+          "aprovacao_real": null,
+          "motivo_simulado": "Leitura representativa no cenário sintético"
+        }
+      ],
+      "estados": [
+        {
+          "id": "principal",
+          "descricao": "Atual abaixo da requerida",
+          "excluir_ids": [],
+          "esperado": {
+            "leitura_utilizada": "ME-SINT-06-atual",
+            "anterior": "ME-SINT-06-anterior",
+            "inicial": "ME-SINT-06-inicial",
+            "motivo_selecao": "Menor leitura válida, representativa e comparável da execução; correção formal substitui apenas para a simulação do estado correspondente",
+            "exact": {
+              "margin_mm": {
+                "numerador": "-7",
+                "denominador": "100"
+              },
+              "loss_percent": {
+                "numerador": "1135",
+                "denominador": "51"
+              },
+              "short_rate_mm_year": {
+                "numerador": "73",
+                "denominador": "20"
+              },
+              "long_rate_mm_year": {
+                "numerador": "16571",
+                "denominador": "12020"
+              },
+              "triage_rate_mm_year": {
+                "numerador": "73",
+                "denominador": "20"
+              }
+            },
+            "consulta": {
+              "margin_mm": "-0.070000000000",
+              "loss_percent": "22.254901960784",
+              "short_rate_mm_year": "3.650000000000",
+              "long_rate_mm_year": "1.378618968386",
+              "triage_rate_mm_year": "3.650000000000"
+            },
+            "life_triage_days": null,
+            "dimensional": "below",
+            "trend": "loss",
+            "resultado_sistema": null,
+            "divergencia_sistema": null,
+            "status": "PENDENTE_EXECUCAO_NA_PLATAFORMA"
+          }
+        }
+      ],
+      "aceite_engenharia": "PENDENTE"
+    },
+    {
+      "id": "ME-SINT-07",
+      "tipo": "correcao",
+      "cenario": "Correção após revisão",
+      "ficticio": true,
+      "cliente_ficticio": "SINTÉTICO - Albuquerque",
+      "unidade_ficticia": "Correia",
+      "responsavel_ficticio": "FICTÍCIO - Enzo Gabriel Costa",
+      "ativo": "TAG-SINT-007",
+      "componente": "TRECHO-A",
+      "ponto": "P01",
+      "posicao": "0G",
+      "serie": "ME-SINT-07-SERIE-01",
+      "nominal": {
+        "valor": "14.00",
+        "unidade": "mm",
+        "origem": "Catálogo fictício; não participa dos cálculos"
+      },
+      "metodo": "UT-SINT",
+      "resolucao_origem": "0.01",
+      "condicao_servico": "DEMONSTRACAO",
+      "isometrico": {
+        "codigo": "ISO-SINT-07",
+        "revisao": "01",
+        "folha": "1",
+        "localizacao": "Trecho e posição fictícios, sem representação de equipamento real"
+      },
+      "instrumento": {
+        "codigo": "UT-SINT-07",
+        "tipo": "Ultrassom fictício",
+        "calibracao_simulada_desde": "2023-11-26",
+        "calibracao_simulada_ate": "2027-11-30",
+        "certificado_real": null
+      },
+      "procedimento": {
+        "codigo": "ME-SINT",
+        "revisao": "TESTE-01",
+        "situacao": "NAO_HOMOLOGADO"
+      },
+      "requisito": {
+        "valor": "8",
+        "unidade": "mm",
+        "origem": "Premissa fictícia de teste",
+        "memoria": "Valor fornecido para exercitar o software; não é dimensionamento de equipamento",
+        "vigencia_desde": "2024-03-05",
+        "aprovado_apenas_como_premissa_do_cenario": true,
+        "aprovacao_real": null
+      },
+      "premissas": [
+        "Mesma posição e parede física",
+        "Mesmo método e condição de serviço",
+        "Comparabilidade aceita exclusivamente para simulação",
+        "Dias corridos divididos por 365"
+      ],
+      "evidencias": {
+        "situacao": "A_PREPARAR_NA_BASE_DE_TESTE",
+        "necessarias": [
+          "foto do ponto/local",
+          "foto da leitura"
+        ],
+        "arquivos_existentes": []
+      },
+      "leituras": [
+        {
+          "id": "ME-SINT-07-inicial",
+          "papel": "inicial",
+          "valor": "10",
+          "unidade": "mm",
+          "data": "2024-11-30",
+          "execucao": "ME-SINT-07-EXEC-2024-11-30",
+          "decisao_simulada": "valid",
+          "representativa": true,
+          "comparavel": true,
+          "referencia_inicial_aprovada_no_cenario": true,
+          "corrige": null,
+          "aprovacao_real": null,
+          "motivo_simulado": "Leitura representativa no cenário sintético"
+        },
+        {
+          "id": "ME-SINT-07-anterior",
+          "papel": "anterior",
+          "valor": "9.50",
+          "unidade": "mm",
+          "data": "2025-11-30",
+          "execucao": "ME-SINT-07-EXEC-2025-11-30",
+          "decisao_simulada": "valid",
+          "representativa": true,
+          "comparavel": true,
+          "referencia_inicial_aprovada_no_cenario": false,
+          "corrige": null,
+          "aprovacao_real": null,
+          "motivo_simulado": "Leitura representativa no cenário sintético"
+        },
+        {
+          "id": "ME-SINT-07-atual",
+          "papel": "atual",
+          "valor": "9",
+          "unidade": "mm",
+          "data": "2026-11-30",
+          "execucao": "ME-SINT-07-EXEC-2026-11-30",
+          "decisao_simulada": "valid",
+          "representativa": true,
+          "comparavel": true,
+          "referencia_inicial_aprovada_no_cenario": false,
+          "corrige": null,
+          "aprovacao_real": null,
+          "motivo_simulado": "Leitura representativa no cenário sintético",
+          "revisao_simulada_em": "2026-11-30T10:00:00-03:00"
+        },
+        {
+          "id": "ME-SINT-07-correcao",
+          "papel": "correcao",
+          "valor": "8.90",
+          "unidade": "mm",
+          "data": "2026-11-30",
+          "execucao": "ME-SINT-07-EXEC-2026-11-30",
+          "decisao_simulada": "valid",
+          "representativa": true,
+          "comparavel": true,
+          "referencia_inicial_aprovada_no_cenario": false,
+          "corrige": "ME-SINT-07-atual",
+          "aprovacao_real": null,
+          "motivo_simulado": "Correção fictícia de transcrição; original preservado",
+          "autor_codigo": "PROF-SINT-07",
+          "data_proposta": "2026-11-30T11:00:00-03:00",
+          "aprovacao_simulada_em": "2026-11-30T12:00:00-03:00"
+        }
+      ],
+      "estados": [
+        {
+          "id": "antes_correcao",
+          "descricao": "Original revisado, antes da correção",
+          "excluir_ids": [
+            "ME-SINT-07-correcao"
+          ],
+          "esperado": {
+            "leitura_utilizada": "ME-SINT-07-atual",
+            "anterior": "ME-SINT-07-anterior",
+            "inicial": "ME-SINT-07-inicial",
+            "motivo_selecao": "Menor leitura válida, representativa e comparável da execução; correção formal substitui apenas para a simulação do estado correspondente",
+            "exact": {
+              "margin_mm": {
+                "numerador": "1",
+                "denominador": "1"
+              },
+              "loss_percent": {
+                "numerador": "10",
+                "denominador": "1"
+              },
+              "short_rate_mm_year": {
+                "numerador": "1",
+                "denominador": "2"
+              },
+              "long_rate_mm_year": {
+                "numerador": "1",
+                "denominador": "2"
+              },
+              "triage_rate_mm_year": {
+                "numerador": "1",
+                "denominador": "2"
+              }
+            },
+            "consulta": {
+              "margin_mm": "1.000000000000",
+              "loss_percent": "10.000000000000",
+              "short_rate_mm_year": "0.500000000000",
+              "long_rate_mm_year": "0.500000000000",
+              "triage_rate_mm_year": "0.500000000000"
+            },
+            "life_triage_days": 730,
+            "dimensional": "above",
+            "trend": "loss",
+            "resultado_sistema": null,
+            "divergencia_sistema": null,
+            "status": "PENDENTE_EXECUCAO_NA_PLATAFORMA"
+          }
+        },
+        {
+          "id": "apos_correcao",
+          "descricao": "Nova correção aprovada no cenário; resultado anterior preservado",
+          "excluir_ids": [
+            "ME-SINT-07-atual"
+          ],
+          "esperado": {
+            "leitura_utilizada": "ME-SINT-07-correcao",
+            "anterior": "ME-SINT-07-anterior",
+            "inicial": "ME-SINT-07-inicial",
+            "motivo_selecao": "Menor leitura válida, representativa e comparável da execução; correção formal substitui apenas para a simulação do estado correspondente",
+            "exact": {
+              "margin_mm": {
+                "numerador": "9",
+                "denominador": "10"
+              },
+              "loss_percent": {
+                "numerador": "11",
+                "denominador": "1"
+              },
+              "short_rate_mm_year": {
+                "numerador": "3",
+                "denominador": "5"
+              },
+              "long_rate_mm_year": {
+                "numerador": "11",
+                "denominador": "20"
+              },
+              "triage_rate_mm_year": {
+                "numerador": "3",
+                "denominador": "5"
+              }
+            },
+            "consulta": {
+              "margin_mm": "0.900000000000",
+              "loss_percent": "11.000000000000",
+              "short_rate_mm_year": "0.600000000000",
+              "long_rate_mm_year": "0.550000000000",
+              "triage_rate_mm_year": "0.600000000000"
+            },
+            "life_triage_days": 547,
+            "dimensional": "above",
+            "trend": "loss",
+            "resultado_sistema": null,
+            "divergencia_sistema": null,
+            "status": "PENDENTE_EXECUCAO_NA_PLATAFORMA"
+          }
+        }
+      ],
+      "aceite_engenharia": "PENDENTE"
+    }
+  ],
+  "aviso": "Dados de demonstração. Nenhum cadastro, upload ou aprovação real foi criado."
+}

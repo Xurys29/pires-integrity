@@ -1,0 +1,10 @@
+LOTE SINTETICO DE ME
+7 cenários e 8 estados de resultado, incluindo antes/depois da correção.
+Nenhum registro foi criado no banco. Anexos devem ser preparados e identificados como fictícios na base isolada.
+Os resultados esperados pressupõem validação e comparabilidade fictícias para o cenário, sem homologação real.
+conferencia.csv: resultados da plataforma, divergência e parecer estão vazios de propósito.
+Abra/importando CSV como UTF-8, separador ; e decimal . . Célula vazia de vida não significa zero.
+lote_me.json preserva entradas e frações exatas. Não classificar usando os valores arredondados do CSV.
+Preencha sistema_* somente após cadastrar, validar e consultar a plataforma. Registre o commit e os IDs reais usados.
+Uma eventual conferencia_motor.json compara apenas a matemática; não preenche a coluna da plataforma nem prova seu fluxo.
+Datas distintas na mesma posição formam histórico; leituras da mesma execução/data não geram taxas entre si.
